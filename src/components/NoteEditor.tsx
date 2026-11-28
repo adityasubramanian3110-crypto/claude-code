@@ -18,11 +18,21 @@ export function NoteEditor({ cardId, onChange }: { cardId: string; onChange?: ()
   const [saved, setSaved] = useState(true);
   const fileRef = useRef<HTMLInputElement>(null);
 
+  // Set once you type or pick a photo, so the saved note loading late can't overwrite your edit.
+  const touched = useRef(false);
+
   useEffect(() => {
-    getNote(cardId).then((n) => { setNote(n?.note ?? ''); setPhoto(n?.photo); setSaved(true); });
+    touched.current = false;
+    getNote(cardId).then((n) => {
+      if (touched.current) return;
+      setNote(n?.note ?? '');
+      setPhoto(n?.photo);
+      setSaved(true);
+    });
   }, [cardId]);
 
   const persist = async (next: { note: string; photo?: Blob }) => {
+    touched.current = true;
     await saveNote({ cardId, ...next });
     setSaved(true);
     onChange?.();
@@ -34,7 +44,7 @@ export function NoteEditor({ cardId, onChange }: { cardId: string; onChange?: ()
         value={note}
         placeholder="Your note: a memory, a place, a person this word reminds you of"
         rows={2}
-        onChange={(e) => { setNote(e.target.value); setSaved(false); }}
+        onChange={(e) => { touched.current = true; setNote(e.target.value); setSaved(false); }}
         onBlur={() => !saved && persist({ note, photo })}
       />
       <div className="row">

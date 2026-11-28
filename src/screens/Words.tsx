@@ -1,7 +1,6 @@
 import { useState } from 'react';
-import { CONTRASTS } from '../content/rung0';
 import { WORDS, type Word } from '../content/a1';
-import { State, soundAudio, wordAudio, wordImage } from '../lib/deck';
+import { State, wordAudio, wordImage } from '../lib/deck';
 import { playSeq } from '../lib/audio';
 import { NoteEditor } from '../components/NoteEditor';
 import { usePhoto } from '../lib/usePhoto';
@@ -10,19 +9,16 @@ import type { Snapshot } from '../lib/useStore';
 const STATE_LABEL: Record<number, string> = { [State.Learning]: 'learning', [State.Review]: 'known', [State.Relearning]: 'relearning' };
 
 export function Words({ snap }: { snap: Snapshot }) {
-  const [tab, setTab] = useState<'pictures' | 'sounds'>('pictures');
   const [open, setOpen] = useState<Word | null>(null);
   const byId = new Map(snap.cards.map((c) => [c.id, c]));
 
   return (
     <section className="screen">
-      <div className="tabs">
-        <button className={tab === 'pictures' ? 'on' : ''} onClick={() => setTab('pictures')}>Pictures</button>
-        <button className={tab === 'sounds' ? 'on' : ''} onClick={() => setTab('sounds')}>Sounds</button>
-      </div>
-
-      {tab === 'pictures' ? (
-        <div className="grid">
+      <header className="top-head">
+        <h2>Picture words</h2>
+        <p className="hint">{WORDS.length} A1 words</p>
+      </header>
+      <div className="grid">
           {WORDS.map((w) => {
             const st = byId.get(`p:${w.id}`)?.fsrs.state;
             return (
@@ -33,28 +29,7 @@ export function Words({ snap }: { snap: Snapshot }) {
               </button>
             );
           })}
-        </div>
-      ) : (
-        CONTRASTS.map((c) => (
-          <div key={c.id} className="card">
-            <h3>{c.title} <span className="ipa">{c.hint}</span></h3>
-            <div className="chips">
-              {c.pairs.map((p, i) => {
-                const st = byId.get(`s:${c.id}:${i}`)?.fsrs.state;
-                return (
-                  <button
-                    key={i}
-                    className={`chip ${st === undefined ? 'unseen' : ''}`}
-                    onClick={() => playSeq([soundAudio(p[0], 'dalia'), soundAudio(p[1], 'dalia')])}
-                  >
-                    {p[0]} · {p[1]}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-        ))
-      )}
+      </div>
 
       {open && <WordSheet w={open} onClose={() => setOpen(null)} />}
     </section>

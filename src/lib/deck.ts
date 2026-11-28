@@ -3,6 +3,7 @@ import { createEmptyCard, fsrs, generatorParameters, Rating, State, type Card as
 import { CONTRASTS, type Contrast } from '../content/rung0';
 import { WORDS, slug, type Word } from '../content/a1';
 import type { FreqSentence, FreqWord } from '../content/freq';
+import { PRON_PAGES, plain, type PronPage } from '../content/pron';
 import type { CardKind, CardRow } from './db';
 
 export { Rating, State };
@@ -17,6 +18,7 @@ export interface CatalogEntry {
   freq?: FreqWord;
   sentence?: FreqSentence;
   linked?: string; // picture card id when this top-2500 word is also a picture word
+  pron?: PronPage;
 }
 
 /** Sound cards: contrast by contrast, but the first pair of every contrast comes first. */
@@ -46,7 +48,13 @@ function pictureOrder(): CatalogEntry[] {
 
 export const SOUND_CARDS = soundOrder();
 export const PICTURE_CARDS = pictureOrder();
-export const CATALOG = new Map<string, CatalogEntry>([...SOUND_CARDS, ...PICTURE_CARDS].map((e) => [e.id, e]));
+/**
+ * Read-aloud cards, one per pronunciation guide page. They are never introduced automatically:
+ * "Add to daily practice" on a guide page creates the card, and from then on it is due like any other.
+ */
+export const PRON_CARDS: CatalogEntry[] = PRON_PAGES.map((p) => ({ id: `pr:${p.id}`, kind: 'pron', pron: p }));
+
+export const CATALOG = new Map<string, CatalogEntry>([...SOUND_CARDS, ...PICTURE_CARDS, ...PRON_CARDS].map((e) => [e.id, e]));
 
 /** Top-2500 practice cards in rank order (words that are already picture cards are left out). */
 export const FREQ_CARDS: CatalogEntry[] = [];
@@ -182,6 +190,10 @@ export function wordAudio(word: Word, voice: string) {
 
 export function freqLevelOf(e: CatalogEntry) {
   return Math.ceil(e.freq!.rank / 100);
+}
+
+export function pronAudio(example: string) {
+  return `${import.meta.env.BASE_URL}audio/pron/${slug(plain(example))}.mp3`;
 }
 
 export function wordImage(word: Word) {

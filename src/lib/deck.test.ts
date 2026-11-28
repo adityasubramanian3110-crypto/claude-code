@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { CONTRASTS, rung0Words } from '../content/rung0';
 import { WORDS, slug } from '../content/a1';
-import { CATALOG, PICTURE_CARDS, Rating, SOUND_CARDS, State, buildQueue, fmtInterval, newCard, rate, requeuePosition } from './deck';
+import { CATALOG, PICTURE_CARDS, PRON_CARDS, Rating, SOUND_CARDS, State, buildQueue, fmtInterval, newCard, rate, requeuePosition } from './deck';
 
 const T0 = new Date('2026-11-17T09:00:00');
 
@@ -10,7 +10,7 @@ describe('content', () => {
     expect(CONTRASTS).toHaveLength(12);
     expect(WORDS.length).toBeGreaterThanOrEqual(150);
     expect(new Set(WORDS.map((w) => w.id)).size).toBe(WORDS.length);
-    expect(CATALOG.size).toBe(SOUND_CARDS.length + PICTURE_CARDS.length);
+    expect(CATALOG.size).toBe(SOUND_CARDS.length + PICTURE_CARDS.length + PRON_CARDS.length);
   });
 
   it('keeps accented minimal pairs apart in file names', () => {

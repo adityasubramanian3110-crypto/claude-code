@@ -5,6 +5,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { CONTRASTS, SOUND_VOICES, rung0Words } from '../src/content/rung0.ts';
 import { WORDS, slug } from '../src/content/a1.ts';
 import { parseSentences, parseWords, spokenWord } from '../src/content/freq.ts';
+import { PRON_PAGES, plain } from '../src/content/pron.ts';
 
 const REGION = process.env.AZURE_SPEECH_REGION ?? 'eastus';
 const KEY = process.env.AZURE_SPEECH_KEY ?? 'proxy-injected';
@@ -74,6 +75,11 @@ for (const w of FREQ) {
   const s = SENT.get(w.word);
   if (s) jobs.push(() => synth('es-MX-JorgeNeural', s.text, '-5%', `public/audio/freq/s/${w.id}.mp3`));
 }
+
+// Pronunciation guide: each example word or phrase, slightly slower (Dalia).
+mkdirSync('public/audio/pron', { recursive: true });
+for (const t of new Set(PRON_PAGES.flatMap((p) => p.examples.map(plain))))
+  jobs.push(() => synth('es-MX-DaliaNeural', t, '-10%', `public/audio/pron/${slug(t)}.mp3`));
 
 let done = 0, made = 0;
 const workers = Array.from({ length: 4 }, async () => {

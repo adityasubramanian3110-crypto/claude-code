@@ -37,23 +37,24 @@ export function Home({ snap, go }: { snap: Snapshot; go: (r: string) => void }) 
         <p className="hint">{minToday} min today · {hours.toFixed(1)} h total</p>
       </div>
 
-      <div className="card">
+      <button className="card as-button top-card" onClick={() => go('learn/pron')}>
         <h3>Rung 0 · sounds</h3>
         <Bar value={pct(known(soundIds), soundIds.length)} />
         <p className="hint">
           {known(soundIds)} of {soundIds.length} pairs learned · {mature(soundIds)} mature · {CONTRASTS.length} contrasts
         </p>
-      </div>
+        <p className="hint link">Pronunciation guide →</p>
+      </button>
 
       {FREQ_ENTRIES.size > 0 && <TopCard snap={snap} go={go} />}
 
-      <div className="card">
+      <button className="card as-button top-card" onClick={() => go('learn/pictures')}>
         <h3>A1 · picture words</h3>
         <Bar value={pct(known(picIds), picIds.length)} />
         <p className="hint">
           {known(picIds)} of {picIds.length} words learned · {mature(picIds)} mature
         </p>
-      </div>
+      </button>
     </section>
   );
 }
@@ -66,7 +67,7 @@ function TopCard({ snap, go }: { snap: Snapshot; go: (r: string) => void }) {
   const mastered = (ids: typeof all) => ids.filter((e) => isMastered(rows.get(progressCardId(e)))).length;
   const started = all.filter((e) => rows.has(progressCardId(e))).length;
   return (
-    <button className="card as-button top-card" onClick={() => go('top')}>
+    <button className="card as-button top-card" onClick={() => go('learn/top')}>
       <h3>Top 2500 · level {level}</h3>
       <Bar value={mastered(inLevel)} />
       <p className="hint">

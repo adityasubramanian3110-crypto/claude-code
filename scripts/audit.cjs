@@ -11,11 +11,19 @@ const slug = (s) => s.toLowerCase().normalize('NFC').replace(/[áéíóúüñ]/g
 
 // One step through a top-2500 card: reveal it, then rate Good. Returns true if it acted.
 async function freqStep(p) {
-  if (!(await p.locator('.freq-card').count())) return false;
-  if (await p.locator('.freq-card button:has-text("Got it")').count()) { await p.click('button:has-text("Got it")'); return true; }
-  if (await p.locator('.freq-card button:has-text("Show")').count()) { await p.click('.freq-card button:has-text("Show")'); return true; }
-  await p.click('button.grade.g3');
-  return true;
+  const card = p.locator('.freq-card');
+  if (!(await card.count())) return false;
+  for (const sel of ['button:has-text("Got it")', 'button:has-text("Show")', 'button.grade.g3']) {
+    const b = card.locator(sel);
+    if (await b.count()) { await b.first().click({ timeout: 2000 }); await p.waitForTimeout(150); return true; }
+  }
+  return false; // mid-transition: look again
+}
+
+// Open a section of the Learn tab.
+async function learn(p, label) {
+  await p.click('.tabbar button:has-text("Learn")');
+  await p.click(`.learn .tabs button:has-text("${label}")`);
 }
 
 async function dbCounts(p) {
@@ -249,14 +257,14 @@ async function dbCounts(p) {
   } else check('Leaving a session with Back still logs it', false, 'nothing to study');
 
   // 8. Words screen shows the note and photo
-  await p.click('.tabbar button:has-text("Words")');
+  await learn(p, 'Picture words');
   await p.waitForTimeout(500);
   const photos = await p.locator('.tile img.photo').count();
   check('Your photo replaces the icon in the word list', photos === 1, `${photos} photo tiles`);
   await p.screenshot({ path: `${OUT}/c-words.png` });
 
   // 8b. Top 2500 dictionary
-  await p.click('.tabbar button:has-text("Top 2500")');
+  await learn(p, 'Top 2500');
   await p.waitForSelector('.freq-row');
   const levels = await p.locator('.level').count();
   const firstRows = await p.locator('.freq-row .w').allTextContents();
@@ -283,6 +291,59 @@ async function dbCounts(p) {
   check('Dictionary entry shows the example sentence and its translation', /Mi hermana es doctora/.test(serText) && /My sister is a doctor/.test(serText));
   await p.click('.freq-sheet button:has-text("Close")');
   await p.fill('#freq-search', '');
+
+  // 8c. Pronunciation guide
+  check('Four tabs: Home, Study, Learn, Settings', (await p.locator('.tabbar button').allTextContents()).join(',') === '⌂Home,▶Study,☰Learn,⚙Settings');
+  await learn(p, 'Pronunciation');
+  await p.waitForSelector('.guide-row');
+  check('Pronunciation guide lists 16 sounds', (await p.locator('.guide-row').count()) === 16);
+  await p.locator('.guide-row', { hasText: 'r and rr' }).click();
+  await p.waitForSelector('.guide-page');
+  const guideText = await p.textContent('.guide-page');
+  const focusLetters = await p.locator('.chip.example b.focus').allTextContents();
+  check('Guide page: explanation, highlighted examples, related drills', /tap of the tongue/.test(guideText) && focusLetters.includes('rr') && (await p.locator('.drill-group').count()) === 2, `focus: ${focusLetters.slice(0, 4).join(',')}`);
+  await p.evaluate(() => { window.__played = []; });
+  await p.locator('.chip.example').nth(1).click();
+  await p.waitForTimeout(400);
+  const playedPron = await p.evaluate(() => window.__played.at(-1) || '');
+  const pronOk = await p.evaluate(async (u) => { const r = await fetch(u); return r.ok && (await r.arrayBuffer()).byteLength > 1000; }, playedPron);
+  check('Tapping an example plays its audio', /audio\/pron\/perro\.mp3$/.test(playedPron) && pronOk, playedPron.split('/').slice(-2).join('/'));
+  await p.click('button:has-text("Practise now")');
+  for (let i = 0; i < 20 && !(await p.locator('.drill-sheet:has-text("¡Listo!")').count()); i++) {
+    if (await p.locator('.drill-sheet button:has-text("Show")').count()) await p.click('.drill-sheet button:has-text("Show")');
+    else await p.click('.drill-sheet button:has-text("Next")');
+  }
+  check('Quick flashcards run through every example', (await p.locator('.drill-sheet:has-text("¡Listo!")').count()) === 1 && /8 \/ 8/.test(await p.textContent('.drill-sheet')));
+  await p.click('.drill-sheet button:has-text("Close")');
+  await p.click('button:has-text("Add to daily practice")');
+  await p.waitForSelector('text=In your daily practice');
+  await p.click('.tabbar button:has-text("Study")');
+  await p.waitForSelector('h2:has-text("Study")');
+  await p.click('button:has-text("Start")');
+  let pronCard = false;
+  for (let i = 0; i < 300 && !pronCard; i++) {
+    try {
+      if (await p.locator('.pron-card').count()) {
+        const before = await p.locator('.pron-card .grades').count();
+        await p.click('.pron-card button:has-text("Show")');
+        pronCard = before === 0 && (await p.locator('.pron-card .grades').count()) === 1 && (await p.locator('.pron-card b.focus').count()) >= 1;
+        await p.click('button.grade.g3');
+        break;
+      }
+      if (await p.locator('text=¡Listo!').count()) break;
+      if (await p.locator('button:has-text("Test me")').count()) { await p.click('button:has-text("Test me")'); continue; }
+      if (await p.locator('.pair-btn:not([disabled])').count()) { await p.locator('.pair-btn').first().click(); await p.click('button:has-text("Next")'); continue; }
+      if (await freqStep(p)) continue;
+      if (await p.locator('.picture-card button:has-text("Got it")').count()) { await p.click('.picture-card button:has-text("Got it")'); continue; }
+      if (await p.locator('.picture-slot.placeholder').count()) { await p.click('.picture-card'); await p.click('.picture-card'); await p.click('button.grade.g3'); continue; }
+      if (await p.locator('button:has-text("Stop here")').count()) { await p.click('button:has-text("5 more minutes")'); continue; }
+    } catch (e) { }
+    await p.waitForTimeout(150);
+  }
+  check('Added sound shows up in Study as a read-aloud card', pronCard);
+  await p.click('button:has-text("End")');
+  await p.click('button:has-text("Done")');
+  await p.waitForSelector('text=Rung 0');
 
   // 9. Backup export, wipe, import
   c = await dbCounts(p);
@@ -313,7 +374,7 @@ async function dbCounts(p) {
 
   // 11. Dark mode renders the card readably
   await p.emulateMedia({ colorScheme: 'dark' });
-  await p.click('.tabbar button:has-text("Words")');
+  await learn(p, 'Picture words');
   await p.locator('.tile').first().click();
   await p.waitForTimeout(400);
   await p.screenshot({ path: `${OUT}/d-dark-sheet.png` });

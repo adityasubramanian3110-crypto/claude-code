@@ -23,7 +23,8 @@ export function useSnapshot() {
     const started = today.filter((r) => r.state === State.New);
     setSnap({
       cards, settings, sessions, freq,
-      newToday: started.filter((r) => !r.cardId.startsWith('f:')).length,
+      // Read-aloud cards are added by hand, so they don't use up the daily allowance.
+      newToday: started.filter((r) => !r.cardId.startsWith('f:') && !r.cardId.startsWith('pr:')).length,
       freqNewToday: started.filter((r) => r.cardId.startsWith('f:')).length,
     });
   }, []);

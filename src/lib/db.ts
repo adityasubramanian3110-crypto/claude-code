@@ -2,11 +2,11 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import type { Card as FsrsCard } from 'ts-fsrs';
 
-export type CardKind = 'sound' | 'picture' | 'freq';
+export type CardKind = 'sound' | 'picture' | 'freq' | 'pron';
 
 /** A card the learner has started. Cards not in this store are still "new". */
 export interface CardRow {
-  id: string; // s:<contrastId>:<pairIndex> | p:<wordId> | f:<freqWordId>
+  id: string; // s:<contrastId>:<pairIndex> | p:<wordId> | f:<freqWordId> | pr:<pronPageId>
   kind: CardKind;
   fsrs: FsrsCard;
   introduced: number; // ms timestamp
