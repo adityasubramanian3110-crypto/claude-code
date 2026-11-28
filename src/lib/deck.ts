@@ -2,6 +2,7 @@
 import { createEmptyCard, fsrs, generatorParameters, Rating, State, type Card as FsrsCard, type Grade } from 'ts-fsrs';
 import { CONTRASTS, type Contrast } from '../content/rung0';
 import { WORDS, slug, type Word } from '../content/a1';
+import type { FreqSentence, FreqWord } from '../content/freq';
 import type { CardKind, CardRow } from './db';
 
 export { Rating, State };
@@ -13,6 +14,9 @@ export interface CatalogEntry {
   contrast?: Contrast;
   pair?: [string, string];
   word?: Word;
+  freq?: FreqWord;
+  sentence?: FreqSentence;
+  linked?: string; // picture card id when this top-2500 word is also a picture word
 }
 
 /** Sound cards: contrast by contrast, but the first pair of every contrast comes first. */
@@ -43,6 +47,32 @@ function pictureOrder(): CatalogEntry[] {
 export const SOUND_CARDS = soundOrder();
 export const PICTURE_CARDS = pictureOrder();
 export const CATALOG = new Map<string, CatalogEntry>([...SOUND_CARDS, ...PICTURE_CARDS].map((e) => [e.id, e]));
+
+/** Top-2500 practice cards in rank order (words that are already picture cards are left out). */
+export const FREQ_CARDS: CatalogEntry[] = [];
+/** Every top-2500 word by its id, including linked picture words, for the dictionary. */
+export const FREQ_ENTRIES = new Map<string, CatalogEntry>();
+
+/** Add the top-2500 words (loaded at startup) to the catalog. Safe to call more than once. */
+export function registerFreq(words: FreqWord[], sentences: Map<string, FreqSentence>) {
+  if (FREQ_ENTRIES.size) return;
+  const picture = new Map(PICTURE_CARDS.map((e) => [e.word!.word, e.id]));
+  for (const w of words) {
+    const linked = picture.get(w.word);
+    const e: CatalogEntry = { id: `f:${w.id}`, kind: 'freq', freq: w, sentence: sentences.get(w.word), linked };
+    FREQ_ENTRIES.set(w.id, e);
+    if (!linked) {
+      CATALOG.set(e.id, e);
+      FREQ_CARDS.push(e);
+    }
+  }
+}
+
+/** The card that holds progress for a top-2500 word: its own, or the picture card it shares. */
+export const progressCardId = (e: CatalogEntry) => e.linked ?? e.id;
+
+/** Mastered = in long-term review with a stability of 21+ days (the spec's "mature" bar). */
+export const isMastered = (row: CardRow | undefined) => !!row && row.fsrs.state === State.Review && row.fsrs.stability >= 21;
 
 export function scheduler(retention = 0.9) {
   return fsrs(generatorParameters({
@@ -94,7 +124,7 @@ export interface QueueItem {
  * Build a session queue: due cards (most overdue first), then up to `newAllowed` new cards
  * alternating sound and picture. Reviews come first so a short session always clears what is due.
  */
-export function buildQueue(rows: CardRow[], now: Date, newAllowed: number): QueueItem[] {
+export function buildQueue(rows: CardRow[], now: Date, newAllowed: number, freqAllowed = 0): QueueItem[] {
   const due = rows
     .filter((r) => isDue(r, now) && CATALOG.has(r.id))
     .sort((a, b) => new Date(a.fsrs.due).getTime() - new Date(b.fsrs.due).getTime())
@@ -107,6 +137,15 @@ export function buildQueue(rows: CardRow[], now: Date, newAllowed: number): Queu
     const takeSound = sounds.length && (!pics.length || fresh.length % 2 === 0);
     const e = takeSound ? sounds.shift()! : pics.shift()!;
     fresh.push({ id: e.id, isNew: true });
+  }
+  // Top-2500 words in rank order, interleaved with the sound and picture cards.
+  const freq = FREQ_CARDS.filter((e) => !seen.has(e.id)).slice(0, Math.max(0, freqAllowed));
+  if (freq.length) {
+    const core = fresh.splice(0);
+    while (core.length || freq.length) {
+      if (core.length) fresh.push(core.shift()!);
+      if (freq.length) fresh.push({ id: freq.shift()!.id, isNew: true });
+    }
   }
   // Spread new cards through the reviews so each session mixes old and new.
   if (!due.length) return fresh;
@@ -139,6 +178,10 @@ export function soundAudio(word: string, voice: string) {
 
 export function wordAudio(word: Word, voice: string) {
   return `${import.meta.env.BASE_URL}audio/word/${word.id}.${voice}.mp3`;
+}
+
+export function freqLevelOf(e: CatalogEntry) {
+  return Math.ceil(e.freq!.rank / 100);
 }
 
 export function wordImage(word: Word) {

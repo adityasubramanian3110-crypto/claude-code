@@ -1,0 +1,502 @@
+# Example sentences for the top 2500, written for Latin American Spanish.
+# Columns: word (as in words.tsv), sentence, the form of the word used in it (the gap in cloze cards), English.
+el	El perro duerme en la sala.	El	The dog sleeps in the living room.
+de	Mi mamá es de Guadalajara.	de	My mom is from Guadalajara.
+que	Creo que va a llover.	que	I think that it's going to rain.
+a	Vamos a la playa el sábado.	a	We're going to the beach on Saturday.
+en	Las llaves están en la mesa.	en	The keys are on the table.
+y	Quiero pan y café.	y	I want bread and coffee.
+ser	Mi hermana es doctora.	es	My sister is a doctor.
+no	No tengo tiempo hoy.	No	I don't have time today.
+un	Tengo un perro y dos gatos.	un	I have a dog and two cats.
+se	Mi hijo se levanta a las siete.	se	My son gets up at seven.
+por	Gracias por tu ayuda.	por	Thanks for your help.
+uno	Solo quiero uno, por favor.	uno	I only want one, please.
+con	Voy al cine con mis amigos.	con	I'm going to the movies with my friends.
+su	Ella vive con su abuela.	su	She lives with her grandmother.
+para	Este regalo es para ti.	para	This gift is for you.
+haber	Hay un restaurante cerca de aquí.	Hay	There's a restaurant near here.
+lo	No lo sé.	lo	I don't know (it).
+este	Este carro es muy rápido.	Este	This car is very fast.
+estar	¿Cómo estás?	estás	How are you?
+tener	Tengo dos hermanos.	Tengo	I have two brothers.
+como	Habla como su papá.	como	He talks like his dad.
+me	Me gusta mucho esta canción.	Me	I really like this song.
+todo	Todo está bien.	Todo	Everything is fine.
+poder	¿Puedo pasar?	Puedo	Can I come in?
+hacer	¿Qué vas a hacer mañana?	hacer	What are you going to do tomorrow?
+más	Quiero más tiempo para estudiar.	más	I want more time to study.
+si	Si llueve, no vamos.	Si	If it rains, we're not going.
+pero	Es caro, pero es muy bueno.	pero	It's expensive, but it's very good.
+ese	¿Quién es ese señor?	ese	Who is that man?
+mucho	Tengo mucho trabajo esta semana.	mucho	I have a lot of work this week.
+muy	La sopa está muy caliente.	muy	The soup is very hot.
+te	Te llamo más tarde.	Te	I'll call you later.
+ir	Mañana voy al doctor.	voy	Tomorrow I'm going to the doctor.
+o	¿Quieres té o café?	o	Do you want tea or coffee?
+mi	Mi casa es tu casa.	Mi	My house is your house.
+decir	¿Qué dijo el maestro?	dijo	What did the teacher say?
+otro	Quiero otro vaso de agua.	otro	I want another glass of water.
+le	Le di el libro a Ana.	Le	I gave the book to Ana.
+ver	¿Viste la película anoche?	Viste	Did you see the movie last night?
+ya	Ya terminé la tarea.	Ya	I already finished the homework.
+año	Mi hijo tiene cinco años.	años	My son is five years old.
+querer	Quiero aprender español.	Quiero	I want to learn Spanish.
+tu	¿Dónde está tu celular?	tu	Where is your cell phone?
+cuando	Llámame cuando llegues.	cuando	Call me when you arrive.
+yo	Yo también tengo hambre.	Yo	I'm hungry too.
+solo	Solo tengo diez pesos.	Solo	I only have ten pesos.
+dar	Te doy mi número.	doy	I'll give you my number.
+sin	Un café sin azúcar, por favor.	sin	A coffee without sugar, please.
+bueno	Es un buen libro.	buen	It's a good book.
+día	Hoy es un día bonito.	día	Today is a nice day.
+saber	No sé dónde está.	sé	I don't know where it is.
+vez	Fui a México una vez.	vez	I went to Mexico once.
+sobre	El gato está sobre la cama.	sobre	The cat is on the bed.
+también	Yo también quiero ir.	también	I want to go too.
+deber	Debes descansar más.	Debes	You should rest more.
+así	No lo hagas así.	así	Don't do it like that.
+nuestro	Nuestro hijo estudia en la universidad.	Nuestro	Our son studies at the university.
+nos	Nos vemos mañana.	Nos	See you tomorrow.
+porque	No fui porque estaba enfermo.	porque	I didn't go because I was sick.
+mismo	Tenemos el mismo nombre.	mismo	We have the same name.
+él	Él es mi mejor amigo.	Él	He is my best friend.
+nuevo	Compré un celular nuevo.	nuevo	I bought a new cell phone.
+alguno	¿Tienes alguna pregunta?	alguna	Do you have any questions?
+qué	¿Qué hora es?	Qué	What time is it?
+bien	Todo va a estar bien.	bien	Everything is going to be fine.
+primero	Es mi primer día de trabajo.	primer	It's my first day of work.
+dos	Quiero dos tacos, por favor.	dos	I want two tacos, please.
+entre	La farmacia está entre el banco y el parque.	entre	The pharmacy is between the bank and the park.
+desde	Vivo aquí desde 2015.	desde	I've lived here since 2015.
+hasta	¡Hasta mañana!	Hasta	See you tomorrow!
+grande	Su casa es muy grande.	grande	Their house is very big.
+parte	¿De qué parte de México eres?	parte	What part of Mexico are you from?
+ahora	Ahora no puedo hablar.	Ahora	I can't talk now.
+creer	Creo que tienes razón.	Creo	I think you're right.
+nada	No pasa nada.	nada	It's nothing. / No worries.
+mejor	Es mejor salir temprano.	mejor	It's better to leave early.
+persona	Es una persona muy amable.	persona	She's a very kind person.
+ni	No tengo ni idea.	ni	I have no idea.
+cosa	Tengo muchas cosas que hacer.	cosas	I have a lot of things to do.
+tiempo	No tengo tiempo.	tiempo	I don't have time.
+donde	Esta es la casa donde nací.	donde	This is the house where I was born.
+pasar	¿Qué pasó?	pasó	What happened?
+algo	¿Quieres tomar algo?	algo	Do you want something to drink?
+seguir	Sigue derecho dos cuadras.	Sigue	Keep going straight for two blocks.
+dejar	Dejé mis llaves en el carro.	Dejé	I left my keys in the car.
+vida	La vida es bella.	vida	Life is beautiful.
+llegar	El tren llega a las ocho.	llega	The train arrives at eight.
+tan	¡Eres tan amable!	tan	You're so kind!
+poco	Hablo un poco de español.	poco	I speak a little Spanish.
+tanto	Te quiero tanto.	tanto	I love you so much.
+después	Nos vemos después de la clase.	después	See you after class.
+e	Hablo español e inglés.	e	I speak Spanish and English.
+siempre	Siempre desayuno a las siete.	Siempre	I always have breakfast at seven.
+país	México es un país muy grande.	país	Mexico is a very big country.
+encontrar	No encuentro mis lentes.	encuentro	I can't find my glasses.
+gente	Hay mucha gente en el metro.	gente	There are a lot of people on the subway.
+cada	Voy al gimnasio cada día.	cada	I go to the gym every day.
+poner	¿Dónde pongo la leche?	pongo	Where do I put the milk?
+llevar	Lleva una chamarra, hace frío.	Lleva	Take a jacket, it's cold.
+mundo	Quiero viajar por todo el mundo.	mundo	I want to travel all over the world.
+hablar	¿Hablas inglés?	Hablas	Do you speak English?
+pensar	Estoy pensando en ti.	pensando	I'm thinking about you.
+gracias	Muchas gracias por todo.	gracias	Thank you very much for everything.
+parecer	Me parece una buena idea.	parece	It seems like a good idea to me.
+les	¿Les gusta la comida mexicana?	Les	Do you all like Mexican food?
+lugar	Es un lugar muy tranquilo.	lugar	It's a very quiet place.
+trabajo	Salgo del trabajo a las seis.	trabajo	I leave work at six.
+hecho	El pastel está hecho en casa.	hecho	The cake is homemade.
+cuenta	La cuenta, por favor.	cuenta	The bill, please.
+quien	Ella es quien me ayudó.	quien	She's the one who helped me.
+forma	No hay otra forma de hacerlo.	forma	There's no other way to do it.
+menos	Son las tres menos cuarto.	menos	It's a quarter to three.
+nunca	Nunca he estado en Perú.	Nunca	I've never been to Peru.
+caso	En ese caso, mejor me quedo.	caso	In that case, I'd better stay.
+mujer	Esa mujer es mi jefa.	mujer	That woman is my boss.
+casa	Mañana me quedo en casa.	casa	Tomorrow I'm staying home.
+antes	Lávate las manos antes de comer.	antes	Wash your hands before eating.
+hombre	El hombre del sombrero es mi tío.	hombre	The man with the hat is my uncle.
+gobierno	El gobierno anunció nuevas leyes.	gobierno	The government announced new laws.
+durante	Dormí durante el viaje.	durante	I slept during the trip.
+ellos	Ellos viven en Monterrey.	Ellos	They live in Monterrey.
+volver	¿A qué hora vuelves?	vuelves	What time are you coming back?
+cómo	¿Cómo te llamas?	Cómo	What's your name? (How do you call yourself?)
+contra	México juega contra Brasil hoy.	contra	Mexico plays against Brazil today.
+aunque	Voy a ir, aunque llueva.	aunque	I'm going to go, even if it rains.
+ciudad	La Ciudad de México es enorme.	Ciudad	Mexico City is huge.
+tomar	¿Quieres tomar un café?	tomar	Do you want to have a coffee?
+momento	Un momento, por favor.	momento	One moment, please.
+medio	Llego en media hora.	media	I'll arrive in half an hour.
+gustar	Me gustan los tacos.	gustan	I like tacos.
+cual	El restaurante al cual fuimos era muy bueno.	cual	The restaurant we went to was very good.
+problema	No hay problema.	problema	No problem.
+mal	Me siento mal hoy.	mal	I feel bad today.
+nacional	Hoy es fiesta nacional.	nacional	Today is a national holiday.
+último	Es el último tren de la noche.	último	It's the last train of the night.
+hora	¿A qué hora empieza la clase?	hora	What time does the class start?
+aquí	Ven aquí, por favor.	aquí	Come here, please.
+ella	Ella trabaja en un hospital.	Ella	She works in a hospital.
+santo	Mañana es el día de mi santo.	santo	Tomorrow is my saint's day.
+salir	Vamos a salir a cenar.	salir	We're going out for dinner.
+hoy	Hoy hace mucho calor.	Hoy	It's very hot today.
+partido	¿Viste el partido de fútbol?	partido	Did you watch the soccer game?
+esperar	Te espero en la entrada.	espero	I'll wait for you at the entrance.
+necesitar	Necesito ayuda, por favor.	Necesito	I need help, please.
+alguien	¿Alguien sabe la respuesta?	Alguien	Does anyone know the answer?
+grupo	Estudio en un grupo de cinco personas.	grupo	I study in a group of five people.
+tipo	¿Qué tipo de música te gusta?	tipo	What kind of music do you like?
+mayor	Mi hermano mayor vive en Chicago.	mayor	My older brother lives in Chicago.
+conocer	Mucho gusto en conocerte.	conocerte	Nice to meet you.
+historia	Me encanta la historia de México.	historia	I love the history of Mexico.
+tres	Tengo tres hijos.	tres	I have three children.
+cualquiera	Puedes llamarme a cualquier hora.	cualquier	You can call me at any time.
+quedar	Nos quedamos en un hotel pequeño.	quedamos	We stayed at a small hotel.
+sentir	Lo siento mucho.	siento	I'm very sorry.
+tal	¿Qué tal tu día?	tal	How was your day?
+público	El parque es público.	público	The park is public.
+vivir	¿Dónde vives?	vives	Where do you live?
+general	En general, me gusta mi trabajo.	general	In general, I like my job.
+ley	Es la ley.	ley	It's the law.
+amigo	Él es mi amigo de la escuela.	amigo	He's my friend from school.
+usar	¿Puedo usar tu teléfono?	usar	Can I use your phone?
+luego	Hasta luego.	luego	See you later.
+verdad	Dime la verdad.	verdad	Tell me the truth.
+venir	¿Vienes a la fiesta?	Vienes	Are you coming to the party?
+social	Trabaja en las redes sociales.	sociales	She works in social media.
+tratar	Voy a tratar de llegar temprano.	tratar	I'm going to try to arrive early.
+nombre	¿Cuál es tu nombre?	nombre	What's your name?
+ninguno	No tengo ningún problema.	ningún	I don't have any problem.
+derecho	Todos tienen derecho a la educación.	derecho	Everyone has the right to education.
+pues	Pues, no sé.	Pues	Well, I don't know.
+mientras	Escucho música mientras cocino.	mientras	I listen to music while I cook.
+nadie	No hay nadie en casa.	nadie	There's nobody home.
+punto	Llegamos a las ocho en punto.	punto	We arrived at eight on the dot.
+mes	Voy a Cancún el próximo mes.	mes	I'm going to Cancún next month.
+segundo	Vivo en el segundo piso.	segundo	I live on the second floor.
+propio	Quiero mi propio negocio.	propio	I want my own business.
+hijo	Mi hijo tiene diez años.	hijo	My son is ten years old.
+entonces	Entonces, ¿nos vemos mañana?	Entonces	So, see you tomorrow?
+trabajar	Trabajo de lunes a viernes.	Trabajo	I work Monday to Friday.
+además	Es barato y, además, está cerca.	además	It's cheap and, besides, it's close.
+manera	Me gusta tu manera de cocinar.	manera	I like your way of cooking.
+unir	Los Estados Unidos están al norte de México.	Unidos	The United States is north of Mexico.
+sistema	El sistema no funciona.	sistema	The system isn't working.
+noche	Buenas noches, que descanses.	noches	Good night, rest well.
+acuerdo	Estoy de acuerdo contigo.	acuerdo	I agree with you.
+Dios	¡Dios mío, qué susto!	Dios	My God, what a fright!
+varios	Tengo varios amigos en Lima.	varios	I have several friends in Lima.
+bajo	El perro está bajo la mesa.	bajo	The dog is under the table.
+fin	Por fin es viernes.	fin	It's finally Friday.
+política	No me gusta hablar de política.	política	I don't like to talk about politics.
+importante	Es muy importante dormir bien.	importante	It's very important to sleep well.
+semana	Nos vemos la próxima semana.	semana	See you next week.
+según	Según el pronóstico, va a llover.	Según	According to the forecast, it's going to rain.
+familia	Mi familia es muy grande.	familia	My family is very big.
+entender	No entiendo la pregunta.	entiendo	I don't understand the question.
+alto	Mi papá es muy alto.	alto	My dad is very tall.
+niño	Los niños juegan en el parque.	niños	The children play in the park.
+empezar	La película empieza a las nueve.	empieza	The movie starts at nine.
+pasado	El año pasado fuimos a Oaxaca.	pasado	Last year we went to Oaxaca.
+único	Eres mi único amor.	único	You're my only love.
+mano	Dame la mano para cruzar la calle.	mano	Give me your hand to cross the street.
+servicio	¿Dónde está el servicio?	servicio	Where is the restroom?
+pueblo	Mis abuelos viven en un pueblo pequeño.	pueblo	My grandparents live in a small town.
+pedir	Voy a pedir unos tacos al pastor.	pedir	I'm going to order some tacos al pastor.
+foto	¿Nos tomas una foto?	foto	Can you take a photo of us?
+hacia	Camina hacia el parque.	hacia	Walk toward the park.
+sino	No es rojo, sino naranja.	sino	It's not red, but orange.
+equipo	¿Cuál es tu equipo favorito?	equipo	What's your favorite team?
+idea	¡Qué buena idea!	idea	What a good idea!
+lado	El baño está al lado de la cocina.	lado	The bathroom is next to the kitchen.
+leer	Me gusta leer antes de dormir.	leer	I like to read before bed.
+claro	¡Claro que sí!	Claro	Of course!
+presidente	El presidente habló en la televisión.	presidente	The president spoke on television.
+palabra	¿Qué significa esta palabra?	palabra	What does this word mean?
+español	Estoy aprendiendo español.	español	I'm learning Spanish.
+buscar	Estoy buscando mis llaves.	buscando	I'm looking for my keys.
+final	El final de la película es muy triste.	final	The end of the movie is very sad.
+tema	Cambiemos de tema.	tema	Let's change the subject.
+existir	Ese lugar ya no existe.	existe	That place doesn't exist anymore.
+cierto	Eso no es cierto.	cierto	That's not true.
+padre	¡Qué padre está tu casa!	padre	Your house is so cool!
+cambiar	Quiero cambiar de trabajo.	cambiar	I want to change jobs.
+video	Mira este video, es muy chistoso.	video	Watch this video, it's really funny.
+terminar	¿A qué hora terminas de trabajar?	terminas	What time do you finish work?
+presentar	Te presento a mi esposa.	presento	Let me introduce you to my wife.
+realizar	La reunión se realizó en la oficina.	realizó	The meeting took place at the office.
+agua	Un vaso de agua, por favor.	agua	A glass of water, please.
+artículo	Leí un artículo muy interesante.	artículo	I read a very interesting article.
+cambio	¿Tienes cambio de cien pesos?	cambio	Do you have change for a hundred pesos?
+perder	Perdí mi cartera en el camión.	Perdí	I lost my wallet on the bus.
+recibir	¿Recibiste mi mensaje?	Recibiste	Did you get my message?
+juego	Este juego es muy divertido.	juego	This game is a lot of fun.
+empresa	Trabajo en una empresa de tecnología.	empresa	I work at a tech company.
+casi	Ya casi llegamos.	casi	We're almost there.
+nosotros	Nosotros vamos en carro.	Nosotros	We're going by car.
+pequeño	Vivo en un departamento pequeño.	pequeño	I live in a small apartment.
+libro	¿Me prestas tu libro?	libro	Will you lend me your book?
+crear	Quiero crear mi propia página web.	crear	I want to create my own website.
+número	¿Me das tu número de teléfono?	número	Can I have your phone number?
+ahí	Pon la caja ahí.	ahí	Put the box there.
+dentro	La llave está dentro del cajón.	dentro	The key is inside the drawer.
+proyecto	Estamos trabajando en un proyecto nuevo.	proyecto	We're working on a new project.
+junto	Vamos a estudiar juntos.	juntos	Let's study together.
+guerra	Mi abuelo vivió la guerra.	guerra	My grandfather lived through the war.
+centro	Vamos al centro a comer.	centro	Let's go downtown to eat.
+aún	Aún no ha llegado.	Aún	He still hasn't arrived.
+ejemplo	Por ejemplo, el pan y la leche.	ejemplo	For example, bread and milk.
+señor	Buenos días, señor.	señor	Good morning, sir.
+millón	La ciudad tiene nueve millones de personas.	millones	The city has nine million people.
+escribir	Escríbeme cuando llegues.	Escríbeme	Write to me when you arrive.
+entrar	¿Puedo entrar?	entrar	May I come in?
+igual	Me da igual.	igual	I don't mind. (It's the same to me.)
+llamar	Me llamo Ana.	llamo	My name is Ana.
+obra	Fuimos a ver una obra de teatro.	obra	We went to see a play.
+madre	Mi madre cocina muy rico.	madre	My mother cooks really well.
+razón	Tienes razón.	razón	You're right.
+aquel	¿Ves aquel edificio?	aquel	Do you see that building over there?
+largo	Fue un día muy largo.	largo	It was a very long day.
+información	Necesito más información.	información	I need more information.
+ganar	¿Quién ganó el partido?	ganó	Who won the game?
+mañana	Nos vemos mañana en la mañana.	mañana	See you tomorrow morning.
+siguiente	Bájate en la siguiente parada.	siguiente	Get off at the next stop.
+publicar	Publiqué las fotos del viaje.	Publiqué	I posted the photos from the trip.
+favor	¿Me haces un favor?	favor	Can you do me a favor?
+real	Es una historia real.	real	It's a true story.
+mil	Cuesta mil pesos.	mil	It costs a thousand pesos.
+programa	Me gusta ese programa de cocina.	programa	I like that cooking show.
+incluir	¿El precio incluye el desayuno?	incluye	Does the price include breakfast?
+tú	¿Y tú, cómo estás?	tú	And you, how are you?
+considerar	Lo voy a considerar.	considerar	I'm going to consider it.
+permitir	No se permite fumar aquí.	permite	Smoking isn't allowed here.
+nivel	Mi nivel de español es básico.	nivel	My level of Spanish is basic.
+ante	Se presentó ante el juez.	ante	He appeared before the judge.
+sin embargo	Es caro; sin embargo, lo voy a comprar.	sin embargo	It's expensive; however, I'm going to buy it.
+diferente	Cada día es diferente.	diferente	Every day is different.
+clase	Tengo clase de español a las cinco.	clase	I have Spanish class at five.
+abrir	¿A qué hora abre la tienda?	abre	What time does the store open?
+dinero	No tengo dinero.	dinero	I don't have any money.
+relación	Tenemos una buena relación.	relación	We have a good relationship.
+internacional	Llegamos al aeropuerto internacional.	internacional	We arrived at the international airport.
+cuanto	En cuanto llegue, te llamo.	cuanto	As soon as I arrive, I'll call you.
+mantener	Hay que mantener la calma.	mantener	We have to keep calm.
+acabar	Acabo de comer.	Acabo	I just ate.
+jugar	Los niños juegan fútbol en la calle.	juegan	The kids play soccer in the street.
+tierra	La Tierra gira alrededor del sol.	Tierra	The Earth goes around the sun.
+fuerza	No tengo fuerza para correr.	fuerza	I don't have the strength to run.
+político	Es un tema político.	político	It's a political issue.
+muerte	La muerte de su perro lo puso muy triste.	muerte	His dog's death made him very sad.
+tarde	Perdón, llegué tarde.	tarde	Sorry, I arrived late.
+estado	Jalisco es un estado de México.	estado	Jalisco is a state of Mexico.
+ti	Esto es para ti.	ti	This is for you.
+falta	Me hace falta dormir.	falta	I need sleep.
+pregunta	¿Puedo hacer una pregunta?	pregunta	Can I ask a question?
+paso	Vamos paso a paso.	paso	Let's go step by step.
+posible	¿Es posible cambiar la fecha?	posible	Is it possible to change the date?
+comenzar	La clase comienza en cinco minutos.	comienza	The class starts in five minutes.
+seguro	¿Estás seguro?	seguro	Are you sure?
+estudio	Ella está en su estudio.	estudio	She's in her studio.
+principal	La calle principal está cerrada.	principal	The main street is closed.
+ayudar	¿Me puedes ayudar?	ayudar	Can you help me?
+sociedad	Vivimos en una sociedad muy diversa.	sociedad	We live in a very diverse society.
+zona	Vivo en una zona tranquila.	zona	I live in a quiet area.
+humano	El cuerpo humano es increíble.	humano	The human body is incredible.
+realidad	En realidad, no me gusta el café.	realidad	Actually, I don't like coffee.
+morir	Me muero de hambre.	muero	I'm dying of hunger.
+resultado	Ya tengo los resultados del examen.	resultados	I already have the exam results.
+tras	Tras la lluvia, salió el sol.	Tras	After the rain, the sun came out.
+a través de	Lo conocí a través de un amigo.	a través de	I met him through a friend.
+cuerpo	Me duele todo el cuerpo.	cuerpo	My whole body hurts.
+conseguir	¡Conseguí el trabajo!	Conseguí	I got the job!
+amor	El amor de mi vida.	amor	The love of my life.
+universidad	Mi hija estudia en la universidad.	universidad	My daughter studies at the university.
+calle	Vivo en esta calle.	calle	I live on this street.
+frente	Te espero frente al cine.	frente	I'll wait for you in front of the movie theater.
+situación	Es una situación difícil.	situación	It's a difficult situation.
+uso	Este celular es de uso personal.	uso	This phone is for personal use.
+incluso	Trabaja incluso los domingos.	incluso	He works even on Sundays.
+joven	Mi abuela se ve muy joven.	joven	My grandmother looks very young.
+desarrollo	El desarrollo del proyecto va bien.	desarrollo	The development of the project is going well.
+chico	El chico de la tienda es muy amable.	chico	The guy at the store is very nice.
+proceso	Aprender un idioma es un proceso largo.	proceso	Learning a language is a long process.
+quién	¿Quién es?	Quién	Who is it?
+utilizar	Utiliza este botón para entrar.	Utiliza	Use this button to go in.
+contar	Te voy a contar un secreto.	contar	I'm going to tell you a secret.
+cuatro	Somos cuatro en mi familia.	cuatro	There are four of us in my family.
+recordar	No recuerdo su nombre.	recuerdo	I don't remember his name.
+puesto	Compramos fruta en un puesto del mercado.	puesto	We bought fruit at a market stall.
+escuchar	¿Me escuchas bien?	escuchas	Can you hear me well?
+ojo	Tiene los ojos verdes.	ojos	She has green eyes.
+económico	Este restaurante es muy económico.	económico	This restaurant is very cheap.
+personal	Es una pregunta personal.	personal	It's a personal question.
+imagen	La imagen no se ve bien.	imagen	The picture doesn't look good.
+mí	¿Es para mí?	mí	Is it for me?
+acción	Me gustan las películas de acción.	acción	I like action movies.
+orden	Pon los libros en orden.	orden	Put the books in order.
+escuela	Los niños van a la escuela a pie.	escuela	The kids walk to school.
+pagar	¿Puedo pagar con tarjeta?	pagar	Can I pay by card?
+viejo	Mi carro ya está muy viejo.	viejo	My car is very old now.
+minuto	Espérame cinco minutos.	minutos	Wait for me for five minutes.
+especial	Hoy es un día especial.	especial	Today is a special day.
+oficial	El idioma oficial es el español.	oficial	The official language is Spanish.
+precio	¿Cuál es el precio?	precio	What's the price?
+cabeza	Me duele la cabeza.	cabeza	I have a headache.
+comer	¿Qué quieres comer?	comer	What do you want to eat?
+intentar	Voy a intentarlo otra vez.	intentarlo	I'm going to try it again.
+línea	Toma la línea dos del metro.	línea	Take line two of the subway.
+base	La base de la comida mexicana es el maíz.	base	The basis of Mexican food is corn.
+sitio	Este sitio web es muy útil.	sitio	This website is very useful.
+ayuda	Gracias por la ayuda.	ayuda	Thanks for the help.
+preguntar	Voy a preguntar en la recepción.	preguntar	I'm going to ask at the front desk.
+mirar	Mira, ahí está el museo.	Mira	Look, there's the museum.
+negro	Prefiero el café negro.	negro	I prefer black coffee.
+comprar	Necesito comprar tortillas.	comprar	I need to buy tortillas.
+cerca	¿Hay un banco cerca?	cerca	Is there a bank nearby?
+todavía	Todavía no he comido.	Todavía	I still haven't eaten.
+blanco	Me gusta tu camisa blanca.	blanca	I like your white shirt.
+mayoría	La mayoría de mis amigos habla inglés.	mayoría	Most of my friends speak English.
+dato	Necesito tus datos para la reservación.	datos	I need your details for the reservation.
+seguridad	Por tu seguridad, usa el cinturón.	seguridad	For your safety, wear your seat belt.
+policía	Llama a la policía.	policía	Call the police.
+lista	Hice una lista de compras.	lista	I made a shopping list.
+lograr	¡Lo logramos!	logramos	We did it!
+actividad	Hay muchas actividades para niños.	actividades	There are lots of activities for kids.
+fuerte	Hoy hace un viento muy fuerte.	fuerte	There's a very strong wind today.
+principio	Al principio no entendía nada.	principio	At first I didn't understand anything.
+elección	Mañana hay elecciones.	elecciones	There are elections tomorrow.
+decidir	Todavía no decido qué hacer.	decido	I still haven't decided what to do.
+importar	No importa.	importa	It doesn't matter.
+sentido	No tiene sentido.	sentido	It doesn't make sense.
+noticia	Tengo una buena noticia.	noticia	I have some good news.
+ambos	Ambos hablan español.	Ambos	Both of them speak Spanish.
+sacar	Saqué una buena calificación.	Saqué	I got a good grade.
+libre	¿Estás libre el sábado?	libre	Are you free on Saturday?
+red	No hay red en esta zona.	red	There's no signal in this area.
+necesario	No es necesario.	necesario	It's not necessary.
+camino	Estoy en camino.	camino	I'm on my way.
+convertir	Quiero convertir pesos a dólares.	convertir	I want to convert pesos to dollars.
+medida	¿Qué medida es esta?	medida	What size is this?
+aparecer	Mi gato apareció después de dos días.	apareció	My cat showed up after two days.
+película	Vamos a ver una película.	película	Let's watch a movie.
+miembro	Soy miembro del club.	miembro	I'm a member of the club.
+ocurrir	¿Qué ocurrió aquí?	ocurrió	What happened here?
+caer	Se me cayó el vaso.	cayó	I dropped the glass.
+rey	El Día de Reyes comemos rosca.	Reyes	On Three Kings' Day we eat rosca.
+pesar	¿Cuánto pesa la maleta?	pesa	How much does the suitcase weigh?
+aire	Abre la ventana, necesito aire.	aire	Open the window, I need some air.
+plan	¿Cuál es el plan para hoy?	plan	What's the plan for today?
+ofrecer	¿Te puedo ofrecer algo de tomar?	ofrecer	Can I offer you something to drink?
+cara	Lávate la cara.	cara	Wash your face.
+valor	Tuvo el valor de decir la verdad.	valor	He had the courage to tell the truth.
+educación	La educación es muy importante.	educación	Education is very important.
+conocido	Es un actor muy conocido.	conocido	He's a very well-known actor.
+servir	¿Para qué sirve esto?	sirve	What is this for?
+página	Abran el libro en la página diez.	página	Open the book to page ten.
+luz	Apaga la luz, por favor.	luz	Turn off the light, please.
+prueba	Mañana tengo una prueba de matemáticas.	prueba	Tomorrow I have a math test.
+producir	México produce mucho aguacate.	produce	Mexico produces a lot of avocado.
+local	Compramos en el mercado local.	local	We shop at the local market.
+cinco	Llego en cinco minutos.	cinco	I'll be there in five minutes.
+usted	¿Cómo está usted?	usted	How are you? (formal)
+demasiado	Comí demasiado.	demasiado	I ate too much.
+aprender	Quiero aprender a cocinar.	aprender	I want to learn to cook.
+total	En total son doscientos pesos.	total	In total it's two hundred pesos.
+mundial	México jugó en el Mundial.	Mundial	Mexico played in the World Cup.
+futuro	En el futuro quiero vivir en la playa.	futuro	In the future I want to live by the beach.
+inglés	Mi hijo estudia inglés en la escuela.	inglés	My son studies English at school.
+comunidad	La comunidad organizó una fiesta.	comunidad	The community organized a party.
+web	Busca la información en la página web.	web	Look for the information on the website.
+interés	Tengo mucho interés en el arte.	interés	I'm very interested in art.
+realmente	¿Realmente quieres ir?	Realmente	Do you really want to go?
+campo	Mis abuelos viven en el campo.	campo	My grandparents live in the countryside.
+hermano	Mi hermano es mayor que yo.	hermano	My brother is older than me.
+difícil	El examen fue muy difícil.	difícil	The exam was very hard.
+población	La población de la ciudad está creciendo.	población	The city's population is growing.
+movimiento	No hagas movimientos bruscos.	movimientos	Don't make sudden movements.
+región	Es una región muy bonita.	región	It's a very beautiful region.
+serie	Estoy viendo una serie nueva.	serie	I'm watching a new series.
+explicar	¿Me puedes explicar otra vez?	explicar	Can you explain it to me again?
+demás	No te preocupes por lo que digan los demás.	demás	Don't worry about what others say.
+respuesta	No sé la respuesta.	respuesta	I don't know the answer.
+actual	Mi trabajo actual es muy tranquilo.	actual	My current job is very relaxed.
+cultura	Me encanta la cultura mexicana.	cultura	I love Mexican culture.
+peor	Es la peor película del año.	peor	It's the worst movie of the year.
+organización	Trabaja en una organización sin fines de lucro.	organización	She works at a nonprofit organization.
+voz	Tienes una voz muy bonita.	voz	You have a very nice voice.
+rico	¡Qué rico está el pozole!	rico	The pozole is delicious!
+hola	¡Hola! ¿Qué tal?	Hola	Hi! How's it going?
+paz	Déjame en paz.	paz	Leave me alone.
+salud	¡Salud!	Salud	Cheers! / Bless you!
+capital	Lima es la capital de Perú.	capital	Lima is the capital of Peru.
+obtener	Quiero obtener mi licencia de manejo.	obtener	I want to get my driver's license.
+militar	Su papá es militar.	militar	Her dad is in the military.
+olvidar	No olvides tu paraguas.	olvides	Don't forget your umbrella.
+cargo	Ella está a cargo de la tienda.	cargo	She's in charge of the store.
+fuente	Nos vemos en la fuente de la plaza.	fuente	See you at the fountain in the square.
+producto	Este producto es de México.	producto	This product is from Mexico.
+investigación	La policía abrió una investigación.	investigación	The police opened an investigation.
+significar	¿Qué significa esto?	significa	What does this mean?
+duda	Si tienes alguna duda, pregúntame.	duda	If you have any questions, ask me.
+fácil	No es fácil, pero es posible.	fácil	It's not easy, but it's possible.
+subir	Sube al segundo piso.	Sube	Go up to the second floor.
+modo	De todos modos, gracias.	modos	Anyway, thanks.
+bastante	Hablas español bastante bien.	bastante	You speak Spanish quite well.
+matar	Este calor me está matando.	matando	This heat is killing me.
+valer	Vale la pena visitar Oaxaca.	Vale	Oaxaca is worth visiting.
+atención	Pongan atención, por favor.	atención	Pay attention, please.
+consejo	¿Me das un consejo?	consejo	Can you give me some advice?
+oportunidad	Es una gran oportunidad.	oportunidad	It's a great opportunity.
+condición	El carro está en buenas condiciones.	condiciones	The car is in good condition.
+común	Es un nombre muy común.	común	It's a very common name.
+mensaje	Te mandé un mensaje.	mensaje	I sent you a message.
+allí	Allí está la parada del camión.	Allí	There's the bus stop.
+julio	Mi cumpleaños es en julio.	julio	My birthday is in July.
+respecto	Con respecto a la cena, yo invito.	respecto	As for dinner, it's on me.
+miedo	Tengo miedo de los perros.	miedo	I'm afraid of dogs.
+canción	Esta canción me recuerda a ti.	canción	This song reminds me of you.
+participar	¿Quieres participar en el concurso?	participar	Do you want to take part in the contest?
+anterior	La semana anterior estuve enfermo.	anterior	The previous week I was sick.
+control	¿Dónde está el control de la tele?	control	Where's the TV remote?
+experiencia	Tengo experiencia en ventas.	experiencia	I have experience in sales.
+cantidad	Agrega una pequeña cantidad de sal.	cantidad	Add a small amount of salt.
+autor	¿Quién es el autor del libro?	autor	Who is the author of the book?
+formar	Formen grupos de tres.	Formen	Form groups of three.
+espacio	No hay espacio en el carro.	espacio	There's no room in the car.
+opinión	¿Cuál es tu opinión?	opinión	What's your opinion?
+continuar	Vamos a continuar mañana.	continuar	Let's continue tomorrow.
+suerte	¡Buena suerte en tu examen!	suerte	Good luck on your exam!
+distinto	Cada persona es distinta.	distinta	Every person is different.
+media	Son las dos y media.	media	It's half past two.
+mostrar	¿Me puedes mostrar el camino?	mostrar	Can you show me the way?
+apoyo	Gracias por tu apoyo.	apoyo	Thanks for your support.
+papel	No hay papel en el baño.	papel	There's no paper in the bathroom.
+objetivo	Mi objetivo es hablar con fluidez.	objetivo	My goal is to speak fluently.
+establecer	Hay que establecer reglas claras.	establecer	We need to set clear rules.
+corazón	Te lo digo de corazón.	corazón	I'm telling you from the heart.
+siglo	La iglesia es del siglo dieciséis.	siglo	The church is from the sixteenth century.
+suponer	Supongo que sí.	Supongo	I guess so.
+ciudadano	Es ciudadano mexicano.	ciudadano	He's a Mexican citizen.
+libertad	La libertad es un derecho.	libertad	Freedom is a right.
+mercado	Compramos fruta en el mercado.	mercado	We buy fruit at the market.
+cumplir	Mañana cumplo treinta años.	cumplo	Tomorrow I turn thirty.
+compartir	¿Quieres compartir una pizza?	compartir	Do you want to share a pizza?
+vuelta	Vamos a dar una vuelta.	vuelta	Let's go for a walk.
+cuyo	Es el autor cuyo libro te presté.	cuyo	He's the author whose book I lent you.
+jefe	Mi jefe es muy exigente.	jefe	My boss is very demanding.
+resto	El resto del día voy a descansar.	resto	I'm going to rest for the rest of the day.
+música	¿Qué música escuchas?	música	What music do you listen to?
+vos	¿Y vos, de dónde sos?	vos	And you, where are you from? (Argentina)
+menor	Mi hermana menor tiene ocho años.	menor	My little sister is eight years old.
+vista	Desde aquí hay una vista increíble.	vista	There's an incredible view from here.
+dirigir	Ella dirige una escuela de idiomas.	dirige	She runs a language school.
+próximo	Bájate en la próxima estación.	próxima	Get off at the next station.
+arte	Me gusta el arte moderno.	arte	I like modern art.
+acercar	Acércate, no te escucho.	Acércate	Come closer, I can't hear you.
+edad	¿Qué edad tienes?	edad	How old are you?
+reconocer	No te reconocí con lentes.	reconocí	I didn't recognize you with glasses.
+profesor	El profesor explica muy bien.	profesor	The teacher explains really well.
+tercero	Es la tercera vez que te llamo.	tercera	It's the third time I've called you.
+iglesia	La iglesia está en la plaza principal.	iglesia	The church is on the main square.
+fondo	El baño está al fondo a la derecha.	fondo	The bathroom is at the back on the right.

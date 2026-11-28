@@ -9,6 +9,15 @@ const results = [];
 const check = (name, ok, detail = '') => { results.push({ name, ok: !!ok, detail: String(detail) }); console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}${detail ? '  — ' + detail : ''}`); };
 const slug = (s) => s.toLowerCase().normalize('NFC').replace(/[áéíóúüñ]/g, (c) => ({ á: 'a_', é: 'e_', í: 'i_', ó: 'o_', ú: 'u_', ü: 'u__', ñ: 'n_' })[c]).replace(/[^a-z0-9_]/g, '-');
 
+// One step through a top-2500 card: reveal it, then rate Good. Returns true if it acted.
+async function freqStep(p) {
+  if (!(await p.locator('.freq-card').count())) return false;
+  if (await p.locator('.freq-card button:has-text("Got it")').count()) { await p.click('button:has-text("Got it")'); return true; }
+  if (await p.locator('.freq-card button:has-text("Show")').count()) { await p.click('.freq-card button:has-text("Show")'); return true; }
+  await p.click('button.grade.g3');
+  return true;
+}
+
 async function dbCounts(p) {
   return p.evaluate(() => new Promise((res) => {
     const r = indexedDB.open('escalera');
@@ -58,6 +67,8 @@ async function dbCounts(p) {
   const urls = [];
   for (const w of lists.rung0) for (const v of ['dalia', 'jorge']) urls.push(`audio/sound/${slug(w)}.${v}.mp3`);
   for (const w of lists.a1) { for (const v of ['dalia', 'jorge']) urls.push(`audio/word/${w.id}.${v}.mp3`); urls.push(`img/${w.id}.svg`); }
+  for (const id of lists.freq) urls.push(`audio/freq/w/${id}.mp3`);
+  for (const id of lists.freqSentences) urls.push(`audio/freq/s/${id}.mp3`);
   const missing = await p.evaluate(async (us) => { const bad = []; for (const u of us) { const r = await fetch(u); if (!r.ok || +(r.headers.get('content-length') ?? 1) === 0) bad.push(u); } return bad; }, urls);
   check(`All ${urls.length} clips and pictures are served`, missing.length === 0, missing.slice(0, 5).join(', '));
 
@@ -65,10 +76,10 @@ async function dbCounts(p) {
   await p.click('.tabbar button:has-text("Study")');
   await p.waitForSelector('h2:has-text("Study")');
   const lead = await p.textContent('.lead');
-  check('Day 1 offers 10 new cards, 0 due', /0 due · 10 new · 10 min/.test(lead), lead);
+  check('Day 1 offers 20 new cards (10 + 10 top-2500 words), 0 due', /0 due · 20 new · 10 min/.test(lead), lead);
   await p.click('button:has-text("Start")');
   let kinds = [], sound = { right: 0, wrong: 0 }, pics = 0, reviewsSeen = 0, wantWrong = true, photoDone = false, noteDone = false;
-  for (let i = 0; i < 80; i++) {
+  for (let i = 0; i < 300; i++) {
     if (await p.locator('text=¡Listo!').count()) break;
     try {
       if (await p.locator('button:has-text("Test me")').count()) {
@@ -90,15 +101,26 @@ async function dbCounts(p) {
         await p.click('button:has-text("Next")');
         continue;
       }
-      if (await p.locator('button:has-text("Got it")').count()) {
+      if (await p.locator('.freq-card mark.gap').count() && !globalThis.clozeSeen) {
+        const gapText = await p.textContent('.freq-card mark.gap');
+        await p.click('.freq-card button:has-text("Show")');
+        globalThis.clozeSeen = { hidden: gapText.trim() === '', filled: (await p.textContent('.freq-card mark.filled')).trim() };
+        await p.click('button.grade.g3');
+        continue;
+      }
+      if (await p.locator('.freq-card .badge.new').count() && !globalThis.introEnglish) {
+        globalThis.introEnglish = await p.textContent('.freq-card');
+      }
+      if (await freqStep(p)) continue;
+      if (await p.locator('.picture-card button:has-text("Got it")').count()) {
         kinds.push('p'); pics++;
-        if (!noteDone) { await p.fill('textarea', 'mi primera nota'); noteDone = true; }
+        if (!noteDone) { await p.fill('.picture-card textarea', 'mi primera nota'); noteDone = true; }
         else if (!photoDone) {
           const png = await p.screenshot({ clip: { x: 0, y: 0, width: 120, height: 120 } });
-          await p.setInputFiles('.note-editor input[type=file]', { name: 'foto.png', mimeType: 'image/png', buffer: png });
+          await p.setInputFiles('.picture-card .note-editor input[type=file]', { name: 'foto.png', mimeType: 'image/png', buffer: png });
           await p.waitForTimeout(800); photoDone = true;
         }
-        await p.click('button:has-text("Got it")');
+        await p.click('.picture-card button:has-text("Got it")');
         continue;
       }
       if (await p.locator('.picture-slot.placeholder').count()) {
@@ -115,7 +137,14 @@ async function dbCounts(p) {
     const r = indexedDB.open('escalera');
     r.onsuccess = () => { const q = r.result.transaction('reviews').objectStore('reviews').getAll(); q.onsuccess = () => { r.result.close(); res(q.result.filter((x) => x.state === 0).sort((a, b) => a.ts - b.ts).map((x) => x.cardId[0]).join('')); }; };
   }));
-  check('New cards alternate sound and picture', introOrder === 'spspspspsp', introOrder);
+  check('New sound and picture cards still alternate', introOrder.replace(/f/g, '') === 'spspspspsp', introOrder);
+  const freqOrder = await p.evaluate(() => new Promise((res) => {
+    const r = indexedDB.open('escalera');
+    r.onsuccess = () => { const q = r.result.transaction('reviews').objectStore('reviews').getAll(); q.onsuccess = () => { r.result.close(); res(q.result.filter((x) => x.state === 0 && x.cardId.startsWith('f:')).sort((a, b) => a.ts - b.ts).map((x) => x.cardId.slice(2))); }; };
+  }));
+  check('Ten top-2500 words start in rank order, interleaved', freqOrder.join(' ') === 'el de que a en y ser no un se' && /^(s|p)f/.test(introOrder), freqOrder.join(' '));
+  check('Gap-fill card hides the word, then fills it in', !!globalThis.clozeSeen && globalThis.clozeSeen.hidden && globalThis.clozeSeen.filled.length > 0, JSON.stringify(globalThis.clozeSeen));
+  check('New top-2500 card shows no English', !!globalThis.introEnglish && !/\bthe\b|of, from|that, than/.test(globalThis.introEnglish), (globalThis.introEnglish || '').slice(0, 60));
   check('Sound drill marks a wrong answer and names the word', sound.wrong === 1);
   check('Sound drill accepts the right answer', sound.right >= 3, `${sound.right} right`);
   check('Introduced words come back for recall in the same session', reviewsSeen >= 3, `${reviewsSeen} recalls`);
@@ -123,7 +152,7 @@ async function dbCounts(p) {
   await p.click('button:has-text("Done")');
   await p.waitForSelector('text=Rung 0');
   let c = await dbCounts(p);
-  check('Progress saved: 10 cards, reviews, 1 session, note and photo', c.cards === 10 && c.reviews >= 10 && c.sessions === 1 && c.notes === 2, JSON.stringify(c));
+  check('Progress saved: 20 cards, reviews, 1 session, note and photo', c.cards === 20 && c.reviews >= 20 && c.sessions === 1 && c.notes === 2, JSON.stringify(c));
 
   // 4. Daily cap holds, and raising it gives more
   await p.click('.tabbar button:has-text("Study")');
@@ -149,8 +178,9 @@ async function dbCounts(p) {
   check('Two days later, learned cards are due for review', due >= 5, txt);
   await p.click('button:has-text("Start")');
   let order = null, notePhoto = null;
-  for (let i = 0; i < 40 && !order; i++) {
+  for (let i = 0; i < 200 && !order; i++) {
     try {
+      if (await freqStep(p)) continue;
       if (await p.locator('.picture-slot.placeholder').count()) {
         const s1 = { img: await p.locator('.picture-slot img').count(), word: await p.locator('.word').count() };
         await p.click('.picture-card');
@@ -174,7 +204,7 @@ async function dbCounts(p) {
 
   // 6. Session time limit: fast-forward past 10 minutes, next rating pauses with a choice
   await ctx.clock.fastForward('11:00');
-  for (let i = 0; i < 20; i++) {
+  for (let i = 0; i < 200; i++) {
     try {
       if (await p.locator('text=Time\'s up').count()) break;
       if (await p.locator('button:has-text("Test me")').count()) { await p.click('button:has-text("Test me")'); continue; }
@@ -182,6 +212,7 @@ async function dbCounts(p) {
       if (await p.locator('.picture-slot.placeholder').count()) { await p.click('.picture-card'); await p.click('.picture-card'); await p.click('button.grade.g3'); continue; }
       if (await p.locator('button:has-text("Got it")').count()) { await p.click('button:has-text("Got it")'); continue; }
       if (await p.locator('text=¡Listo!').count()) break;
+      if (await freqStep(p)) continue;
     } catch (e) { }
     await p.waitForTimeout(200);
   }
@@ -200,12 +231,13 @@ async function dbCounts(p) {
   if (await p.locator('button:has-text("Start")').count()) {
     await p.click('button:has-text("Start")');
     await ctx.clock.fastForward('01:00');
-    for (let i = 0; i < 10; i++) {
+    for (let i = 0; i < 40; i++) {
       try {
         if (await p.locator('button:has-text("Test me")').count()) { await p.click('button:has-text("Test me")'); continue; }
         if (await p.locator('.pair-btn:not([disabled])').count()) { await p.locator('.pair-btn').first().click(); await p.click('button:has-text("Next")'); break; }
         if (await p.locator('.picture-slot.placeholder').count()) { await p.click('.picture-card'); await p.click('.picture-card'); await p.click('button.grade.g3'); break; }
         if (await p.locator('button:has-text("Got it")').count()) { await p.click('button:has-text("Got it")'); break; }
+        if (await p.locator('.freq-card').count()) { await freqStep(p); if (await p.locator('.freq-card button.grade').count()) { await p.click('button.grade.g3'); break; } continue; }
       } catch (e) { }
       await p.waitForTimeout(200);
     }
@@ -222,6 +254,35 @@ async function dbCounts(p) {
   const photos = await p.locator('.tile img.photo').count();
   check('Your photo replaces the icon in the word list', photos === 1, `${photos} photo tiles`);
   await p.screenshot({ path: `${OUT}/c-words.png` });
+
+  // 8b. Top 2500 dictionary
+  await p.click('.tabbar button:has-text("Top 2500")');
+  await p.waitForSelector('.freq-row');
+  const levels = await p.locator('.level').count();
+  const firstRows = await p.locator('.freq-row .w').allTextContents();
+  check('Dictionary: 25 levels, level 1 lists ranks 1-100 starting el, de, que', levels === 25 && firstRows.length === 100 && firstRows.slice(0, 3).join(',') === 'el,de,que', `${levels} levels, ${firstRows.length} rows`);
+  const startedDots = await p.locator('.freq-row .dot.learning, .freq-row .dot.known').count();
+  check('Dictionary shows progress on words you started', startedDots >= 10, `${startedDots} started in level 1`);
+  await p.waitForSelector('text=saved for offline', { timeout: 90000 }).catch(() => {});
+  check('Level audio downloads for offline use', /saved for offline/.test(await p.textContent('.level-note')), await p.textContent('.level-note'));
+  await p.fill('#freq-search', 'water'); await p.waitForTimeout(200);
+  const water = await p.locator('.freq-row .w').allTextContents();
+  await p.fill('#freq-search', 'nino'); await p.waitForTimeout(200);
+  const nino = await p.locator('.freq-row .w').allTextContents();
+  check('Search works in English and ignores accents', water.includes('el agua') && nino.includes('el niño'), `water: ${water.join(',')} / nino: ${nino.join(',')}`);
+  await p.fill('#freq-search', 'casa'); await p.waitForTimeout(200);
+  await p.locator('.freq-row').first().click();
+  await p.waitForSelector('.freq-sheet');
+  const sheetText = await p.textContent('.freq-sheet');
+  check('Dictionary entry for a picture word: meaning and its picture', /house, home/.test(sheetText) && (await p.locator('.freq-sheet .picture-slot img').count()) === 1, sheetText.slice(0, 60));
+  await p.click('.freq-sheet button:has-text("Close")');
+  await p.fill('#freq-search', 'ser'); await p.waitForTimeout(200);
+  await p.locator('.freq-row', { hasText: 'to be (what' }).first().click();
+  await p.waitForSelector('.freq-sheet');
+  const serText = await p.textContent('.freq-sheet');
+  check('Dictionary entry shows the example sentence and its translation', /Mi hermana es doctora/.test(serText) && /My sister is a doctor/.test(serText));
+  await p.click('.freq-sheet button:has-text("Close")');
+  await p.fill('#freq-search', '');
 
   // 9. Backup export, wipe, import
   c = await dbCounts(p);
@@ -245,7 +306,9 @@ async function dbCounts(p) {
   await p.goto(URL + '#/home'); await p.waitForSelector('text=Rung 0');
   const offAudio = await p.evaluate(async () => { const r = await fetch('audio/word/w-perro.jorge.mp3'); return r.ok && (await r.arrayBuffer()).byteLength > 1000; });
   const offImg = await p.evaluate(async () => (await fetch('img/w-mesa.svg')).ok);
+  const offFreq = await p.evaluate(async () => { const r = await fetch('audio/freq/s/ser.mp3'); return r.ok && (await r.arrayBuffer()).byteLength > 1000; });
   check('Offline: app, audio and pictures all load', offAudio && offImg);
+  check('Offline: downloaded top-2500 audio plays', offFreq);
   await ctx.setOffline(false);
 
   // 11. Dark mode renders the card readably
