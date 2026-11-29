@@ -19,7 +19,7 @@ export function useSnapshot() {
     const [cards, settings, sessions, today, freq] = await Promise.all([
       allCards(), getSettings(), allSessions(), reviewsSince(dayStart()), loadFreq().catch(() => null),
     ]);
-    if (freq) registerFreq(freq.words, freq.sentences);
+    if (freq) registerFreq(freq.words, freq.sentences, freq.definitions);
     const started = today.filter((r) => r.state === State.New);
     setSnap({
       cards, settings, sessions, freq,

@@ -37,6 +37,12 @@ export function FreqSheet({ entry, row, onClose }: { entry: CatalogEntry; row: C
           {w.art && <span className="art">{w.art} </span>}
           {w.word} <span aria-hidden>🔊</span>
         </button>
+        {entry.definition && (
+          <p className="definition" lang="es">
+            <span className="label">Definición</span>
+            {entry.definition}
+          </p>
+        )}
         <p className="gloss">{w.gloss}</p>
         {s && (
           <button className="sentence as-button" onClick={() => playSeq([freqSentenceAudio(w)])}>

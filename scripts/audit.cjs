@@ -113,6 +113,7 @@ async function dbCounts(p) {
         const gapText = await p.textContent('.freq-card mark.gap');
         await p.click('.freq-card button:has-text("Show")');
         globalThis.clozeSeen = { hidden: gapText.trim() === '', filled: (await p.textContent('.freq-card mark.filled')).trim() };
+        globalThis.cardDefinition = (await p.locator('.freq-card .definition').count()) ? await p.textContent('.freq-card .definition') : '';
         await p.click('button.grade.g3');
         continue;
       }
@@ -152,6 +153,7 @@ async function dbCounts(p) {
   }));
   check('Ten top-2500 words start in rank order, interleaved', freqOrder.join(' ') === 'el de que a en y ser no un se' && /^(s|p)f/.test(introOrder), freqOrder.join(' '));
   check('Gap-fill card hides the word, then fills it in', !!globalThis.clozeSeen && globalThis.clozeSeen.hidden && globalThis.clozeSeen.filled.length > 0, JSON.stringify(globalThis.clozeSeen));
+  check('Card back shows the Spanish definition', /Palabra que va antes de un nombre masculino/.test(globalThis.cardDefinition || ''), globalThis.cardDefinition);
   check('New top-2500 card shows no English', !!globalThis.introEnglish && !/\bthe\b|of, from|that, than/.test(globalThis.introEnglish), (globalThis.introEnglish || '').slice(0, 60));
   check('Sound drill marks a wrong answer and names the word', sound.wrong === 1);
   check('Sound drill accepts the right answer', sound.right >= 3, `${sound.right} right`);
@@ -289,6 +291,7 @@ async function dbCounts(p) {
   await p.waitForSelector('.freq-sheet');
   const serText = await p.textContent('.freq-sheet');
   check('Dictionary entry shows the example sentence and its translation', /Mi hermana es doctora/.test(serText) && /My sister is a doctor/.test(serText));
+  check('Dictionary entry shows a simple Spanish definition', /Definición/.test(serText) && /Decir qué o cómo es algo/.test(serText), serText.slice(serText.indexOf('Definición'), serText.indexOf('Definición') + 60));
   await p.click('.freq-sheet button:has-text("Close")');
   await p.fill('#freq-search', '');
 

@@ -46,6 +46,11 @@ export function parseWords(text: string): FreqWord[] {
   });
 }
 
+/** Simple Spanish definitions (public/freq/definitions.tsv): word → definition. */
+export function parseDefinitions(text: string): Map<string, string> {
+  return new Map(rows(text).map(([word, def]) => [word, def]));
+}
+
 export function parseSentences(text: string): Map<string, FreqSentence> {
   return new Map(rows(text).map(([word, text, gap, en]) => [word, { word, text, gap, en }]));
 }

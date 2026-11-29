@@ -1,9 +1,10 @@
 // Loads the top-2500 word list and sentences (small TSV files, precached for offline use).
-import { parseSentences, parseWords, type FreqSentence, type FreqWord } from '../content/freq';
+import { parseDefinitions, parseSentences, parseWords, type FreqSentence, type FreqWord } from '../content/freq';
 
 export interface FreqData {
   words: FreqWord[];
   sentences: Map<string, FreqSentence>;
+  definitions: Map<string, string>;
 }
 
 let loading: Promise<FreqData> | null = null;
@@ -11,11 +12,12 @@ let loading: Promise<FreqData> | null = null;
 export function loadFreq(): Promise<FreqData> {
   loading ??= (async () => {
     const base = import.meta.env.BASE_URL;
-    const [w, s] = await Promise.all([
+    const [w, s, d] = await Promise.all([
       fetch(`${base}freq/words.tsv`).then((r) => r.text()),
       fetch(`${base}freq/sentences.tsv`).then((r) => r.text()),
+      fetch(`${base}freq/definitions.tsv`).then((r) => (r.ok ? r.text() : '')).catch(() => ''),
     ]);
-    return { words: parseWords(w), sentences: parseSentences(s) };
+    return { words: parseWords(w), sentences: parseSentences(s), definitions: parseDefinitions(d) };
   })().catch((e) => {
     loading = null; // allow a retry next time
     throw e;

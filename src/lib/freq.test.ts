@@ -1,15 +1,16 @@
 /// <reference types="node" />
 import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
-import { LEVELS, LEVEL_SIZE, parseSentences, parseWords, splitGap } from '../content/freq';
+import { LEVELS, LEVEL_SIZE, parseDefinitions, parseSentences, parseWords, splitGap } from '../content/freq';
 import { CATALOG, FREQ_CARDS, FREQ_ENTRIES, PICTURE_CARDS, Rating, State, buildQueue, isMastered, newCard, rate, registerFreq } from './deck';
 import { currentLevel, freqStatus } from './freqProgress';
 
 const words = parseWords(readFileSync('public/freq/words.tsv', 'utf8'));
 const sentences = parseSentences(readFileSync('public/freq/sentences.tsv', 'utf8'));
+const definitions = parseDefinitions(readFileSync('public/freq/definitions.tsv', 'utf8'));
 const T0 = new Date('2026-11-28T09:00:00');
 
-beforeAll(() => registerFreq(words, sentences));
+beforeAll(() => registerFreq(words, sentences, definitions));
 
 describe('top 2500 data', () => {
   it('has 2500 unique words in 25 levels, with sentences for levels 1-5', () => {
@@ -65,5 +66,13 @@ describe('top 2500 scheduling', () => {
     const first100 = FREQ_CARDS.slice(0, 100).map((x) => newCard(x, T0));
     const level1Linked = [...FREQ_ENTRIES.values()].slice(0, 100).filter((x) => x.linked).map((x) => newCard(PICTURE_CARDS.find((p) => p.id === x.linked)!, T0));
     expect(currentLevel([...first100, ...level1Linked])).toBeGreaterThan(1);
+  });
+});
+
+describe('simple Spanish definitions', () => {
+  it('cover levels 1-5 in rank order and reach the card entries', () => {
+    expect([...definitions.keys()]).toEqual(words.slice(0, 500).map((w) => w.word));
+    expect(FREQ_ENTRIES.get('casa')!.definition).toMatch(/edificio/);
+    expect(CATALOG.get('f:ser')!.definition).toMatch(/^Decir/);
   });
 });

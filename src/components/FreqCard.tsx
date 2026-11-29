@@ -101,6 +101,7 @@ export function FreqCard({ entry, row, settings, onRate }: Props) {
 
       {revealed && (
         <>
+          {entry.definition && <p className="definition" lang="es">{entry.definition}</p>}
           {!isNew && note && <p className="note">{note}</p>}
           <button className="ghost small" onClick={(e) => { e.stopPropagation(); setSheet(true); }}>
             Diccionario

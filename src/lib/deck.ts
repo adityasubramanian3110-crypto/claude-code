@@ -18,6 +18,7 @@ export interface CatalogEntry {
   word?: Word;
   freq?: FreqWord;
   sentence?: FreqSentence;
+  definition?: string; // simple Spanish definition
   linked?: string; // picture card id when this top-2500 word is also a picture word
   pron?: PronPage;
   phrase?: Phrase;
@@ -69,12 +70,12 @@ export const FREQ_CARDS: CatalogEntry[] = [];
 export const FREQ_ENTRIES = new Map<string, CatalogEntry>();
 
 /** Add the top-2500 words (loaded at startup) to the catalog. Safe to call more than once. */
-export function registerFreq(words: FreqWord[], sentences: Map<string, FreqSentence>) {
+export function registerFreq(words: FreqWord[], sentences: Map<string, FreqSentence>, definitions = new Map<string, string>()) {
   if (FREQ_ENTRIES.size) return;
   const picture = new Map(PICTURE_CARDS.map((e) => [e.word!.word, e.id]));
   for (const w of words) {
     const linked = picture.get(w.word);
-    const e: CatalogEntry = { id: `f:${w.id}`, kind: 'freq', freq: w, sentence: sentences.get(w.word), linked };
+    const e: CatalogEntry = { id: `f:${w.id}`, kind: 'freq', freq: w, sentence: sentences.get(w.word), definition: definitions.get(w.word), linked };
     FREQ_ENTRIES.set(w.id, e);
     if (!linked) {
       CATALOG.set(e.id, e);
