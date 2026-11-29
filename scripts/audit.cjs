@@ -257,7 +257,7 @@ async function dbCounts(p) {
   } else check('Leaving a session with Back still logs it', false, 'nothing to study');
 
   // 8. Words screen shows the note and photo
-  await learn(p, 'Picture words');
+  await learn(p, 'Pictures');
   await p.waitForTimeout(500);
   const photos = await p.locator('.tile img.photo').count();
   check('Your photo replaces the icon in the word list', photos === 1, `${photos} photo tiles`);
@@ -294,7 +294,7 @@ async function dbCounts(p) {
 
   // 8c. Pronunciation guide
   check('Four tabs: Home, Study, Learn, Settings', (await p.locator('.tabbar button').allTextContents()).join(',') === '⌂Home,▶Study,☰Learn,⚙Settings');
-  await learn(p, 'Pronunciation');
+  await learn(p, 'Sounds');
   await p.waitForSelector('.guide-row');
   check('Pronunciation guide lists 16 sounds', (await p.locator('.guide-row').count()) === 16);
   await p.locator('.guide-row', { hasText: 'r and rr' }).click();
@@ -345,6 +345,66 @@ async function dbCounts(p) {
   await p.click('button:has-text("Done")');
   await p.waitForSelector('text=Rung 0');
 
+  // 8d. Phrase book
+  await learn(p, 'Phrases');
+  await p.waitForSelector('#phrase-search');
+  check('Phrase book lists 13 situations', (await p.locator('.guide-row').count()) === 13);
+  await p.locator('.guide-row', { hasText: 'Café and restaurant' }).click();
+  await p.waitForSelector('.phrase-row');
+  const rowsText = await p.locator('.phrase-row .es').allTextContents();
+  check('Situation page lists its phrases with English and notes', rowsText.length === 14 && rowsText.includes('La cuenta, por favor.') && /The check, please/.test(await p.textContent('.phrase-list')), `${rowsText.length} phrases`);
+  await p.evaluate(() => { window.__played = []; });
+  await p.locator('.phrase-row', { hasText: 'La cuenta, por favor.' }).click();
+  await p.waitForTimeout(400);
+  const playedPhrase = await p.evaluate(() => window.__played.at(-1) || '');
+  const phraseOk = await p.evaluate(async (u) => { const r = await fetch(u); return r.ok && (await r.arrayBuffer()).byteLength > 1000; }, playedPhrase);
+  check('Tapping a phrase plays it', /audio\/phrase\/la-cuenta-por-favor\.mp3$/.test(playedPhrase) && phraseOk, playedPhrase.split('/').slice(-2).join('/'));
+  for (const t of ['La cuenta, por favor.', '¿Dónde está el baño?']) await p.locator('li', { has: p.locator('.phrase-row', { hasText: t }) }).locator('.star').click();
+  await p.waitForTimeout(300);
+  check('Starring adds phrases to daily practice', (await p.locator('.star.on').count()) === 2);
+  await p.goBack();
+  await p.waitForSelector('#phrase-search');
+  await p.fill('#phrase-search', 'restroom'); await p.waitForTimeout(200);
+  const found = await p.locator('.phrase-row .es').allTextContents();
+  check('Phrase search works in English', found.includes('¿Dónde está el baño?'), found.join(' | '));
+  await p.fill('#phrase-search', '');
+  await p.click('.tabbar button:has-text("Study")');
+  await p.waitForSelector('h2:has-text("Study")');
+  await p.click('button:has-text("Start")');
+  let phraseSeen = null;
+  for (let i = 0; i < 300 && !phraseSeen; i++) {
+    try {
+      if (await p.locator('.phrase-card').count()) {
+        const prompt = await p.textContent('.phrase-prompt');
+        const shownEs = await p.locator('.phrase-card .phrase-es').count();
+        phraseSeen = { prompt, shownEs };
+        break;
+      }
+      if (await p.locator('text=¡Listo!').count()) break;
+      if (await p.locator('.pron-card button:has-text("Show")').count()) { await p.click('.pron-card button:has-text("Show")'); await p.click('button.grade.g3'); continue; }
+      if (await p.locator('button:has-text("Test me")').count()) { await p.click('button:has-text("Test me")'); continue; }
+      if (await p.locator('.pair-btn:not([disabled])').count()) { await p.locator('.pair-btn').first().click(); await p.click('button:has-text("Next")'); continue; }
+      if (await freqStep(p)) continue;
+      if (await p.locator('.picture-card button:has-text("Got it")').count()) { await p.click('.picture-card button:has-text("Got it")'); continue; }
+      if (await p.locator('.picture-slot.placeholder').count()) { await p.click('.picture-card'); await p.click('.picture-card'); await p.click('button.grade.g3'); continue; }
+      if (await p.locator('button:has-text("Stop here")').count()) { await p.click('button:has-text("5 more minutes")'); continue; }
+    } catch (e) { }
+    await p.waitForTimeout(150);
+  }
+  check('Starred phrase shows up in Study with the English prompt and Spanish audio', !!phraseSeen && /check, please|restroom/.test(phraseSeen.prompt) && phraseSeen.shownEs === 1, JSON.stringify(phraseSeen));
+  await p.click('button:has-text("End")');
+  await p.click('button:has-text("Done")');
+  await p.waitForSelector('text=Rung 0');
+  await learn(p, 'Phrases');
+  await p.locator('.guide-row', { hasText: 'Café and restaurant' }).click();
+  await p.waitForSelector('.phrase-row');
+  await p.locator('li', { has: p.locator('.phrase-row', { hasText: '¿Dónde está el baño?' }) }).locator('.star').click();
+  await p.waitForTimeout(300);
+  const phraseCards = await p.evaluate(() => new Promise((res) => { const r = indexedDB.open('escalera'); r.onsuccess = () => { const q = r.result.transaction('cards').objectStore('cards').getAllKeys(); q.onsuccess = () => { r.result.close(); res(q.result.filter((k) => k.startsWith('ph:'))); }; }; }));
+  check('Unstarring removes a phrase from practice', phraseCards.length === 1 && phraseCards[0] === 'ph:la-cuenta-por-favor', phraseCards.join(','));
+  await p.click('.tabbar button:has-text("Home")');
+  await p.waitForSelector('text=Rung 0');
+
   // 9. Backup export, wipe, import
   c = await dbCounts(p);
   await p.click('.tabbar button:has-text("Settings")');
@@ -374,7 +434,7 @@ async function dbCounts(p) {
 
   // 11. Dark mode renders the card readably
   await p.emulateMedia({ colorScheme: 'dark' });
-  await learn(p, 'Picture words');
+  await learn(p, 'Pictures');
   await p.locator('.tile').first().click();
   await p.waitForTimeout(400);
   await p.screenshot({ path: `${OUT}/d-dark-sheet.png` });

@@ -2,11 +2,11 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import type { Card as FsrsCard } from 'ts-fsrs';
 
-export type CardKind = 'sound' | 'picture' | 'freq' | 'pron';
+export type CardKind = 'sound' | 'picture' | 'freq' | 'pron' | 'phrase';
 
 /** A card the learner has started. Cards not in this store are still "new". */
 export interface CardRow {
-  id: string; // s:<contrastId>:<pairIndex> | p:<wordId> | f:<freqWordId> | pr:<pronPageId>
+  id: string; // s:<contrastId>:<pairIndex> | p:<wordId> | f:<freqWordId> | pr:<pronPageId> | ph:<phraseId>
   kind: CardKind;
   fsrs: FsrsCard;
   introduced: number; // ms timestamp
@@ -82,6 +82,11 @@ export function _resetDbHandle() {
 export async function putCard(row: CardRow) {
   const d = await db();
   await d.put('cards', row);
+}
+
+/** Remove a card from practice (its review history stays in the log). */
+export async function deleteCard(id: string) {
+  await (await db()).delete('cards', id);
 }
 
 export async function allCards(): Promise<CardRow[]> {

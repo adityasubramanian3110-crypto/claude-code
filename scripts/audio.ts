@@ -6,6 +6,7 @@ import { CONTRASTS, SOUND_VOICES, rung0Words } from '../src/content/rung0.ts';
 import { WORDS, slug } from '../src/content/a1.ts';
 import { parseSentences, parseWords, spokenWord } from '../src/content/freq.ts';
 import { PRON_PAGES, plain } from '../src/content/pron.ts';
+import { PHRASES } from '../src/content/phrases.ts';
 
 const REGION = process.env.AZURE_SPEECH_REGION ?? 'eastus';
 const KEY = process.env.AZURE_SPEECH_KEY ?? 'proxy-injected';
@@ -80,6 +81,10 @@ for (const w of FREQ) {
 mkdirSync('public/audio/pron', { recursive: true });
 for (const t of new Set(PRON_PAGES.flatMap((p) => p.examples.map(plain))))
   jobs.push(() => synth('es-MX-DaliaNeural', t, '-10%', `public/audio/pron/${slug(t)}.mp3`));
+
+// Phrase book: every phrase (Jorge), at a natural pace.
+mkdirSync('public/audio/phrase', { recursive: true });
+for (const p of PHRASES) jobs.push(() => synth('es-MX-JorgeNeural', p.es, '-5%', `public/audio/phrase/${p.id}.mp3`));
 
 let done = 0, made = 0;
 const workers = Array.from({ length: 4 }, async () => {

@@ -1,7 +1,9 @@
-export type LearnSection = 'pron' | 'top' | 'pictures';
+export type LearnSection = 'pron' | 'top' | 'phrases' | 'pictures';
 
+// Short labels so four sections fit across a phone screen.
 export const LEARN_SECTIONS: [LearnSection, string][] = [
-  ['pron', 'Pronunciation'],
+  ['pron', 'Sounds'],
   ['top', 'Top 2500'],
-  ['pictures', 'Picture words'],
+  ['phrases', 'Phrases'],
+  ['pictures', 'Pictures'],
 ];

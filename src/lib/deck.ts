@@ -4,6 +4,7 @@ import { CONTRASTS, type Contrast } from '../content/rung0';
 import { WORDS, slug, type Word } from '../content/a1';
 import type { FreqSentence, FreqWord } from '../content/freq';
 import { PRON_PAGES, plain, type PronPage } from '../content/pron';
+import { PHRASES, type Phrase } from '../content/phrases';
 import type { CardKind, CardRow } from './db';
 
 export { Rating, State };
@@ -19,6 +20,7 @@ export interface CatalogEntry {
   sentence?: FreqSentence;
   linked?: string; // picture card id when this top-2500 word is also a picture word
   pron?: PronPage;
+  phrase?: Phrase;
 }
 
 /** Sound cards: contrast by contrast, but the first pair of every contrast comes first. */
@@ -54,7 +56,12 @@ export const PICTURE_CARDS = pictureOrder();
  */
 export const PRON_CARDS: CatalogEntry[] = PRON_PAGES.map((p) => ({ id: `pr:${p.id}`, kind: 'pron', pron: p }));
 
-export const CATALOG = new Map<string, CatalogEntry>([...SOUND_CARDS, ...PICTURE_CARDS, ...PRON_CARDS].map((e) => [e.id, e]));
+/** Phrase cards: created when you star a phrase in the phrase book, removed when you unstar it. */
+export const PHRASE_CARDS: CatalogEntry[] = PHRASES.map((p) => ({ id: `ph:${p.id}`, kind: 'phrase', phrase: p }));
+
+export const CATALOG = new Map<string, CatalogEntry>(
+  [...SOUND_CARDS, ...PICTURE_CARDS, ...PRON_CARDS, ...PHRASE_CARDS].map((e) => [e.id, e]),
+);
 
 /** Top-2500 practice cards in rank order (words that are already picture cards are left out). */
 export const FREQ_CARDS: CatalogEntry[] = [];
@@ -190,6 +197,10 @@ export function wordAudio(word: Word, voice: string) {
 
 export function freqLevelOf(e: CatalogEntry) {
   return Math.ceil(e.freq!.rank / 100);
+}
+
+export function phraseAudio(p: Phrase) {
+  return `${import.meta.env.BASE_URL}audio/phrase/${p.id}.mp3`;
 }
 
 export function pronAudio(example: string) {

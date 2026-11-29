@@ -235,8 +235,8 @@ body[data-session] .tabbar { display: none; }
 
 /* Learn tab */
 .learn { display: flex; flex-direction: column; gap: 14px; }
-.tabs.three { grid-template-columns: repeat(3, 1fr); }
-.tabs.three button { padding: 8px 4px; font-size: 0.9rem; }
+.tabs.four { grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.tabs.four button { padding: 8px 2px; font-size: 0.88rem; min-width: 0; }
 .top-card .link { color: var(--brand); margin-top: 6px; }
 
 /* Pronunciation guide */
@@ -267,3 +267,19 @@ b.focus { color: var(--brand); font-weight: 800; text-decoration: underline; tex
 .pron-word { font-size: 2.4rem; font-weight: 600; margin: 0; text-align: center; overflow-wrap: anywhere; }
 .pron-card { gap: 18px; }
 .drill-sheet { gap: 18px; min-height: 50dvh; justify-content: center; }
+
+/* Phrase book */
+.row.start { justify-content: flex-start; align-items: center; }
+.chev { color: var(--muted); font-size: 1.3rem; }
+.phrase-list { list-style: none; margin: 0; padding: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.phrase-list li { display: grid; grid-template-columns: minmax(0, 1fr) 52px; align-items: stretch; }
+.phrase-list li + li { border-top: 1px solid var(--line); }
+.phrase-row { display: flex; flex-direction: column; gap: 3px; text-align: left; padding: 12px 14px; background: none; border: 0; min-width: 0; }
+.phrase-row .es { font-size: 1.08rem; font-weight: 600; overflow-wrap: anywhere; }
+.phrase-row .en { color: var(--muted); font-size: 0.92rem; }
+.phrase-row .pnote { color: var(--muted); font-size: 0.8rem; font-style: italic; }
+.star { background: none; border: 0; border-left: 1px solid var(--line); font-size: 1.5rem; color: var(--muted); min-height: 48px; }
+.star.on { color: var(--brand); }
+.phrase-card { gap: 18px; }
+.phrase-prompt { font-size: 1.35rem; font-weight: 600; margin: 0; text-align: center; max-width: 26ch; }
+.phrase-es { font-size: 1.6rem; font-weight: 700; color: var(--brand); text-align: center; }
