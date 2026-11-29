@@ -1,6 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { SoundCard } from '../components/SoundCard';
 import { PictureCard } from '../components/PictureCard';
+import { FreqCard } from '../components/FreqCard';
+import { PronCard } from '../components/PronCard';
+import { PhraseCard } from '../components/PhraseCard';
 import { addReview, addSession, putCard, type CardRow } from '../lib/db';
 import { CATALOG, buildQueue, newCard, rate, requeuePosition, type Grade, type QueueItem } from '../lib/deck';
 import { stop } from '../lib/audio';
@@ -60,7 +63,8 @@ export function Study({ snap, onDone }: { snap: Snapshot; onDone: () => void }) 
   }, []);
 
   const newAllowed = Math.max(0, snap.settings.newPerDay - snap.newToday);
-  const preview = buildQueue(snap.cards, new Date(), newAllowed);
+  const freqAllowed = snap.freq ? Math.max(0, snap.settings.freqPerDay - snap.freqNewToday) : 0;
+  const preview = buildQueue(snap.cards, new Date(), newAllowed, freqAllowed);
   const dueCount = preview.filter((q) => !q.isNew).length;
   const newCount = preview.length - dueCount;
 
@@ -172,6 +176,12 @@ export function Study({ snap, onDone }: { snap: Snapshot; onDone: () => void }) 
         />
       ) : entry && (entry.kind === 'sound' ? (
         <SoundCard key={`${item.id}-${run.step}`} entry={entry} isNew={!row} settings={snap.settings} onRate={onRate} />
+      ) : entry.kind === 'phrase' ? (
+        <PhraseCard key={`${item.id}-${run.step}`} entry={entry} row={row} settings={snap.settings} onRate={onRate} />
+      ) : entry.kind === 'pron' ? (
+        <PronCard key={`${item.id}-${run.step}`} entry={entry} row={row} settings={snap.settings} onRate={onRate} />
+      ) : entry.kind === 'freq' ? (
+        <FreqCard key={`${item.id}-${run.step}`} entry={entry} row={row} settings={snap.settings} onRate={onRate} />
       ) : (
         <PictureCard key={`${item.id}-${run.step}`} entry={entry} row={row} settings={snap.settings} onRate={onRate} />
       ))}

@@ -2,11 +2,11 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import type { Card as FsrsCard } from 'ts-fsrs';
 
-export type CardKind = 'sound' | 'picture';
+export type CardKind = 'sound' | 'picture' | 'freq' | 'pron' | 'phrase';
 
 /** A card the learner has started. Cards not in this store are still "new". */
 export interface CardRow {
-  id: string; // s:<contrastId>:<pairIndex> | p:<wordId>
+  id: string; // s:<contrastId>:<pairIndex> | p:<wordId> | f:<freqWordId> | pr:<pronPageId> | ph:<phraseId>
   kind: CardKind;
   fsrs: FsrsCard;
   introduced: number; // ms timestamp
@@ -43,9 +43,10 @@ export interface Settings {
   sessionMinutes: number;
   voice: 'both' | 'dalia' | 'jorge';
   retention: number;
+  freqPerDay: number; // new top-2500 words a day, on top of newPerDay
 }
 
-export const DEFAULT_SETTINGS: Settings = { newPerDay: 10, sessionMinutes: 10, voice: 'both', retention: 0.9 };
+export const DEFAULT_SETTINGS: Settings = { newPerDay: 10, sessionMinutes: 10, voice: 'both', retention: 0.9, freqPerDay: 10 };
 
 interface Schema extends DBSchema {
   cards: { key: string; value: CardRow };
@@ -81,6 +82,11 @@ export function _resetDbHandle() {
 export async function putCard(row: CardRow) {
   const d = await db();
   await d.put('cards', row);
+}
+
+/** Remove a card from practice (its review history stays in the log). */
+export async function deleteCard(id: string) {
+  await (await db()).delete('cards', id);
 }
 
 export async function allCards(): Promise<CardRow[]> {

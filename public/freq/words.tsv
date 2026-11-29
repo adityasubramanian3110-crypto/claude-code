@@ -1,0 +1,2504 @@
+# Top 2500 Spanish words (dictionary forms) in frequency order. Line order = rank.
+# Source: wordfreq 3.1 Spanish frequencies (Robyn Speer et al., CC BY-SA 4.0), forms merged into
+# dictionary words and curated by hand: names, English, vulgar and Spain-only words removed.
+# Columns: word, part of speech, article (nouns), short English meaning (shown in the dictionary only).
+el	det	-	the
+de	prep	-	of, from
+que	conj	-	that, than, which
+a	prep	-	to, at
+en	prep	-	in, on, at
+y	conj	-	and
+ser	v	-	to be (what something is)
+no	adv	-	no, not
+un	det	-	a, an
+se	pron	-	oneself; (to) him, her (before lo/la)
+por	prep	-	for, by, through, because of
+uno	num	-	one
+con	prep	-	with
+su	det	-	his, her, its, their, your (formal)
+para	prep	-	for, in order to
+haber	v	-	to have (helper verb); hay = there is
+lo	pron	-	it, him; lo + adj = the … thing
+este	det	-	this
+estar	v	-	to be (state, location)
+tener	v	-	to have
+como	conj	-	like, as; since
+me	pron	-	me, myself
+todo	det	-	all, every; everything
+poder	v	-	can, to be able to
+hacer	v	-	to do, to make
+más	adv	-	more, most
+si	conj	-	if
+pero	conj	-	but
+ese	det	-	that
+mucho	det	-	a lot, much, many
+muy	adv	-	very
+te	pron	-	you (object), yourself
+ir	v	-	to go
+o	conj	-	or
+mi	det	-	my
+decir	v	-	to say, to tell
+otro	det	-	other, another
+le	pron	-	(to) him, her, you (formal)
+ver	v	-	to see, to watch
+ya	adv	-	already, now; ya no = no longer
+año	n	el	year
+querer	v	-	to want, to love
+tu	det	-	your (informal)
+cuando	conj	-	when
+yo	pron	-	I
+solo	adv	-	only; (adj) alone
+dar	v	-	to give
+sin	prep	-	without
+bueno	adj	-	good; bueno… = well…
+día	n	el	day
+saber	v	-	to know (facts, how to)
+vez	n	la	time (occurrence); a veces = sometimes
+sobre	prep	-	on, about, over
+también	adv	-	also, too
+deber	v	-	must, should; to owe
+así	adv	-	like this, like that, so
+nuestro	det	-	our
+nos	pron	-	us, ourselves, each other
+porque	conj	-	because
+mismo	adj	-	same; -self (yo mismo)
+él	pron	-	he, him
+nuevo	adj	-	new
+alguno	det	-	some, any
+qué	pron	-	what?; ¡qué…! = how…!
+bien	adv	-	well, fine, good
+primero	adj	-	first
+dos	num	-	two
+entre	prep	-	between, among
+desde	prep	-	from, since
+hasta	prep	-	until, up to; even
+grande	adj	-	big, great
+parte	n	la	part
+ahora	adv	-	now
+creer	v	-	to believe, to think
+nada	pron	-	nothing
+mejor	adj	-	better, best
+persona	n	la	person
+ni	conj	-	nor, not even
+cosa	n	la	thing
+tiempo	n	el	time; weather
+donde	adv	-	where
+pasar	v	-	to pass, to happen, to spend (time)
+algo	pron	-	something
+seguir	v	-	to follow, to keep on
+dejar	v	-	to leave, to let; dejar de = to stop
+vida	n	la	life
+llegar	v	-	to arrive
+tan	adv	-	so, as
+poco	adj	-	little, few; un poco = a bit
+tanto	adj	-	so much, so many
+después	adv	-	after, later
+e	conj	-	and (before i-, hi-)
+siempre	adv	-	always
+país	n	el	country
+encontrar	v	-	to find
+gente	n	la	people
+cada	det	-	each, every
+poner	v	-	to put
+llevar	v	-	to carry, to take, to wear
+mundo	n	el	world
+hablar	v	-	to speak, to talk
+pensar	v	-	to think
+gracias	intj	-	thank you
+parecer	v	-	to seem, to look like
+les	pron	-	(to) them, (to) you all
+lugar	n	el	place
+trabajo	n	el	work, job
+hecho	n	el	fact; (adj) done, made
+cuenta	n	la	bill, account; darse cuenta = to realize
+quien	pron	-	who
+forma	n	la	form, way
+menos	adv	-	less, fewer, minus
+nunca	adv	-	never
+caso	n	el	case; hacer caso = to pay attention
+mujer	n	la	woman, wife
+casa	n	la	house, home
+antes	adv	-	before
+hombre	n	el	man
+gobierno	n	el	government
+durante	prep	-	during
+ellos	pron	-	they, them
+volver	v	-	to return, to come back; volver a = to do again
+cómo	adv	-	how?
+contra	prep	-	against
+aunque	conj	-	although, even if
+ciudad	n	la	city
+tomar	v	-	to take, to drink
+momento	n	el	moment
+medio	adj	-	half, middle; (n) means
+gustar	v	-	to like (to be pleasing)
+cual	pron	-	which
+problema	n	el	problem
+mal	adv	-	badly; (adj) bad
+nacional	adj	-	national
+último	adj	-	last, latest
+hora	n	la	hour, time
+aquí	adv	-	here
+ella	pron	-	she, her
+santo	adj	-	holy, saint
+salir	v	-	to go out, to leave
+hoy	adv	-	today
+partido	n	el	(political) party; match, game
+esperar	v	-	to wait, to hope, to expect
+necesitar	v	-	to need
+alguien	pron	-	someone
+grupo	n	el	group
+tipo	n	el	type, kind; guy
+mayor	adj	-	older, bigger, main
+conocer	v	-	to know (people, places), to meet
+historia	n	la	history, story
+tres	num	-	three
+cualquiera	pron	-	any, anyone
+quedar	v	-	to stay, to remain; to fit
+sentir	v	-	to feel; lo siento = I'm sorry
+tal	adj	-	such; ¿qué tal? = how's it going?
+público	adj	-	public
+vivir	v	-	to live
+general	adj	-	general
+ley	n	la	law
+amigo	n	el	friend
+usar	v	-	to use
+luego	adv	-	later, then
+verdad	n	la	truth; ¿verdad? = right?
+venir	v	-	to come
+social	adj	-	social
+tratar	v	-	to try, to treat
+nombre	n	el	name
+ninguno	det	-	none, not any
+derecho	n	el	right, law; (adj) straight
+pues	conj	-	well, then, so
+mientras	conj	-	while
+nadie	pron	-	nobody
+punto	n	el	point, dot
+mes	n	el	month
+segundo	adj	-	second
+propio	adj	-	own
+hijo	n	el	son, child
+entonces	adv	-	then, so
+trabajar	v	-	to work
+además	adv	-	besides, also
+manera	n	la	way, manner
+unir	v	-	to unite, to join
+sistema	n	el	system
+noche	n	la	night
+acuerdo	n	el	agreement; de acuerdo = OK, agreed
+Dios	n	el	God; ¡Dios mío! = my God!
+varios	det	-	several
+bajo	adj	-	low, short; (prep) under
+fin	n	el	end; por fin = finally
+política	n	la	politics, policy
+importante	adj	-	important
+semana	n	la	week
+según	prep	-	according to
+familia	n	la	family
+entender	v	-	to understand
+alto	adj	-	tall, high
+niño	n	el	child, boy
+empezar	v	-	to begin, to start
+pasado	adj	-	past, last (week, year)
+único	adj	-	only, unique
+mano	n	la	hand
+servicio	n	el	service; restroom
+pueblo	n	el	town, village; people
+pedir	v	-	to ask for, to order
+foto	n	la	photo
+hacia	prep	-	toward
+sino	conj	-	but rather
+equipo	n	el	team, equipment
+idea	n	la	idea
+lado	n	el	side
+leer	v	-	to read
+claro	adj	-	clear, light; ¡claro! = of course
+presidente	n	el	president
+palabra	n	la	word
+español	n	el	Spanish; (adj) Spanish
+buscar	v	-	to look for, to pick up
+final	n	el	end; (adj) final
+tema	n	el	topic, subject; song
+existir	v	-	to exist
+cierto	adj	-	certain, true
+padre	n	el	father; ¡qué padre! (MX) = how cool!
+cambiar	v	-	to change
+video	n	el	video
+terminar	v	-	to finish, to end
+presentar	v	-	to present, to introduce
+realizar	v	-	to carry out, to make happen
+agua	n	el	water
+artículo	n	el	article
+cambio	n	el	change; en cambio = on the other hand
+perder	v	-	to lose, to miss
+recibir	v	-	to receive
+juego	n	el	game
+empresa	n	la	company, business
+casi	adv	-	almost
+nosotros	pron	-	we, us
+pequeño	adj	-	small, little
+libro	n	el	book
+crear	v	-	to create
+número	n	el	number
+ahí	adv	-	there
+dentro	adv	-	inside; dentro de = in (time), within
+proyecto	n	el	project
+junto	adj	-	together; junto a = next to
+guerra	n	la	war
+centro	n	el	center, downtown
+aún	adv	-	still, yet
+ejemplo	n	el	example; por ejemplo = for example
+señor	n	el	sir, Mr., gentleman
+millón	n	el	million
+escribir	v	-	to write
+entrar	v	-	to enter, to go in
+igual	adj	-	equal, the same; igual = maybe (colloquial)
+llamar	v	-	to call; llamarse = to be named
+obra	n	la	work (of art), construction site
+madre	n	la	mother
+razón	n	la	reason; tener razón = to be right
+aquel	det	-	that (over there)
+largo	adj	-	long
+información	n	la	information
+ganar	v	-	to win, to earn
+mañana	n	la	morning; (adv) tomorrow
+siguiente	adj	-	next, following
+publicar	v	-	to publish, to post
+favor	n	el	favor; por favor = please
+real	adj	-	real; royal
+mil	num	-	thousand
+programa	n	el	program, show
+incluir	v	-	to include
+tú	pron	-	you (informal)
+considerar	v	-	to consider
+permitir	v	-	to allow
+nivel	n	el	level
+ante	prep	-	before, in front of
+sin embargo	adv	-	however
+diferente	adj	-	different
+clase	n	la	class, kind
+abrir	v	-	to open
+dinero	n	el	money
+relación	n	la	relationship, relation
+internacional	adj	-	international
+cuanto	adv	-	as much as; en cuanto = as soon as
+mantener	v	-	to keep, to maintain
+acabar	v	-	to finish; acabar de = to have just
+jugar	v	-	to play
+tierra	n	la	earth, land, ground
+fuerza	n	la	strength, force
+político	adj	-	political; (n) politician
+muerte	n	la	death
+tarde	n	la	afternoon; (adv) late
+estado	n	el	state
+ti	pron	-	you (after a preposition)
+falta	n	la	lack; hacer falta = to be needed
+pregunta	n	la	question
+paso	n	el	step
+posible	adj	-	possible
+comenzar	v	-	to begin
+seguro	adj	-	sure, safe; (n) insurance
+estudio	n	el	study, studio
+principal	adj	-	main
+ayudar	v	-	to help
+sociedad	n	la	society
+zona	n	la	zone, area
+humano	adj	-	human
+realidad	n	la	reality
+morir	v	-	to die
+resultado	n	el	result
+tras	prep	-	after, behind
+a través de	prep	-	through, across
+cuerpo	n	el	body
+conseguir	v	-	to get, to achieve
+amor	n	el	love
+universidad	n	la	university
+calle	n	la	street
+frente	n	el	front; frente a = facing
+situación	n	la	situation
+uso	n	el	use
+incluso	adv	-	even
+joven	adj	-	young; (n) young person
+desarrollo	n	el	development
+chico	n	el	boy, kid; (adj) small
+proceso	n	el	process
+quién	pron	-	who?
+utilizar	v	-	to use
+contar	v	-	to count, to tell (a story)
+cuatro	num	-	four
+recordar	v	-	to remember, to remind
+puesto	n	el	position, job; stall
+escuchar	v	-	to listen, to hear
+ojo	n	el	eye
+económico	adj	-	economic; cheap
+personal	adj	-	personal; (n) staff
+imagen	n	la	image, picture
+mí	pron	-	me (after a preposition)
+acción	n	la	action
+orden	n	el	order
+escuela	n	la	school
+pagar	v	-	to pay
+viejo	adj	-	old
+minuto	n	el	minute
+especial	adj	-	special
+oficial	adj	-	official
+precio	n	el	price
+cabeza	n	la	head
+comer	v	-	to eat
+intentar	v	-	to try
+línea	n	la	line
+base	n	la	base, basis
+sitio	n	el	place, website
+ayuda	n	la	help
+preguntar	v	-	to ask
+mirar	v	-	to look at, to watch
+negro	adj	-	black
+comprar	v	-	to buy
+cerca	adv	-	near, close
+todavía	adv	-	still, yet
+blanco	adj	-	white
+mayoría	n	la	majority, most
+dato	n	el	piece of data; datos = data
+seguridad	n	la	security, safety
+policía	n	la	police
+lista	n	la	list
+lograr	v	-	to achieve, to manage to
+actividad	n	la	activity
+fuerte	adj	-	strong
+principio	n	el	beginning; principle
+elección	n	la	election, choice
+decidir	v	-	to decide
+importar	v	-	to matter; to import
+sentido	n	el	sense, meaning, direction
+noticia	n	la	news (item)
+ambos	det	-	both
+sacar	v	-	to take out, to get (a grade, a photo)
+libre	adj	-	free
+red	n	la	network, net
+necesario	adj	-	necessary
+camino	n	el	path, way, road
+convertir	v	-	to turn into; convertirse en = to become
+medida	n	la	measure, size
+aparecer	v	-	to appear
+película	n	la	movie
+miembro	n	el	member
+ocurrir	v	-	to happen, to occur
+caer	v	-	to fall
+rey	n	el	king
+pesar	v	-	to weigh; a pesar de = despite
+aire	n	el	air
+plan	n	el	plan
+ofrecer	v	-	to offer
+cara	n	la	face
+valor	n	el	value; courage
+educación	n	la	education; manners
+conocido	adj	-	known, well-known; (n) acquaintance
+servir	v	-	to serve, to be useful
+página	n	la	page
+luz	n	la	light; electricity
+prueba	n	la	test, proof
+producir	v	-	to produce
+local	adj	-	local; (n) premises, shop
+cinco	num	-	five
+usted	pron	-	you (formal)
+demasiado	adv	-	too, too much
+aprender	v	-	to learn
+total	adj	-	total; en total = in all
+mundial	adj	-	worldwide; (n) World Cup
+futuro	n	el	future
+inglés	n	el	English; (adj) English
+comunidad	n	la	community
+web	n	la	website, web
+interés	n	el	interest
+realmente	adv	-	really
+campo	n	el	field, countryside
+hermano	n	el	brother
+difícil	adj	-	difficult, hard
+población	n	la	population
+movimiento	n	el	movement
+región	n	la	region
+serie	n	la	series, TV show
+explicar	v	-	to explain
+demás	pron	-	the rest, others
+respuesta	n	la	answer
+actual	adj	-	current (not "actual")
+cultura	n	la	culture
+peor	adj	-	worse, worst
+organización	n	la	organization
+voz	n	la	voice
+rico	adj	-	rich; tasty
+hola	intj	-	hello, hi
+paz	n	la	peace
+salud	n	la	health; ¡salud! = cheers, bless you
+capital	n	la	capital (city)
+obtener	v	-	to obtain, to get
+militar	adj	-	military; (n) soldier
+olvidar	v	-	to forget
+cargo	n	el	position, charge; a cargo de = in charge of
+fuente	n	la	source, fountain
+producto	n	el	product
+investigación	n	la	research, investigation
+significar	v	-	to mean
+duda	n	la	doubt, question
+fácil	adj	-	easy
+subir	v	-	to go up, to raise, to upload
+modo	n	el	way, mode; de todos modos = anyway
+bastante	adv	-	quite, enough
+matar	v	-	to kill
+valer	v	-	to be worth; vale la pena = it's worth it
+atención	n	la	attention
+consejo	n	el	advice; council
+oportunidad	n	la	opportunity, chance
+condición	n	la	condition
+común	adj	-	common
+mensaje	n	el	message
+allí	adv	-	there
+julio	n	el	July
+respecto	n	el	con respecto a = regarding
+miedo	n	el	fear; tener miedo = to be afraid
+canción	n	la	song
+participar	v	-	to take part
+anterior	adj	-	previous
+control	n	el	control
+experiencia	n	la	experience
+cantidad	n	la	amount, quantity
+autor	n	el	author
+formar	v	-	to form, to train
+espacio	n	el	space
+opinión	n	la	opinion
+continuar	v	-	to continue
+suerte	n	la	luck; ¡suerte! = good luck
+distinto	adj	-	different
+media	n	la	average; y media = half past
+mostrar	v	-	to show
+apoyo	n	el	support
+papel	n	el	paper; role
+objetivo	n	el	goal, objective
+establecer	v	-	to establish, to set
+corazón	n	el	heart
+siglo	n	el	century
+suponer	v	-	to suppose; supongo = I guess
+ciudadano	n	el	citizen
+libertad	n	la	freedom
+mercado	n	el	market
+cumplir	v	-	to fulfill; cumplir años = to have a birthday
+compartir	v	-	to share
+vuelta	n	la	turn, return; dar una vuelta = go for a walk
+cuyo	det	-	whose
+jefe	n	el	boss
+resto	n	el	rest, remainder
+música	n	la	music
+vos	pron	-	you (informal, Argentina and Central America)
+menor	adj	-	younger, smaller, minor
+vista	n	la	view, sight
+dirigir	v	-	to direct, to lead
+próximo	adj	-	next
+arte	n	el	art
+acercar	v	-	to bring closer; acercarse = to approach
+edad	n	la	age
+reconocer	v	-	to recognize, to admit
+profesor	n	el	teacher, professor
+tercero	adj	-	third
+iglesia	n	la	church
+fondo	n	el	bottom, back; fund
+director	n	el	director, principal
+partir	v	-	to leave, to split; a partir de = starting from
+traer	v	-	to bring
+mayo	n	el	May
+vivo	adj	-	alive, lively
+nota	n	la	note, grade
+puerta	n	la	door
+causa	n	la	cause; a causa de = because of
+chino	n	el	Chinese; (adj) Chinese
+civil	adj	-	civil
+andar	v	-	to walk, to go around
+peso	n	el	weight; peso (currency)
+aceptar	v	-	to accept
+chile	n	el	chili pepper
+marzo	n	el	March
+sur	n	el	south
+popular	adj	-	popular
+responder	v	-	to answer, to respond
+viaje	n	el	trip, journey
+muerto	adj	-	dead
+negocio	n	el	business
+antiguo	adj	-	old, ancient, former
+efecto	n	el	effect
+color	n	el	color
+dirección	n	la	address, direction
+feliz	adj	-	happy
+provincia	n	la	province
+natural	adj	-	natural
+voto	n	el	vote
+funcionar	v	-	to work, to function
+privado	adj	-	private
+justicia	n	la	justice
+tampoco	adv	-	neither, not either
+área	n	el	area
+representar	v	-	to represent
+diario	adj	-	daily; (n) newspaper, diary
+loco	adj	-	crazy
+diferencia	n	la	difference
+fecha	n	la	date
+rojo	adj	-	red
+pena	n	la	sorrow, penalty; ¡qué pena! = what a shame
+resultar	v	-	to turn out
+necesidad	n	la	need
+allá	adv	-	over there
+diciembre	n	el	December
+norte	n	el	north
+octubre	n	el	October
+río	n	el	river
+sector	n	el	sector
+médico	n	el	doctor
+malo	adj	-	bad
+arma	n	el	weapon
+decisión	n	la	decision
+compañía	n	la	company
+plaza	n	la	square, place
+cerrar	v	-	to close
+comentario	n	el	comment
+usuario	n	el	user
+evitar	v	-	to avoid
+verdadero	adj	-	true, real
+carrera	n	la	career, race, (university) degree
+mexicano	adj	-	Mexican
+comida	n	la	food, meal
+campaña	n	la	campaign
+trabajador	n	el	worker; (adj) hard-working
+república	n	la	republic
+recurso	n	el	resource
+abril	n	el	April
+internet	n	el	internet
+pobre	adj	-	poor
+central	adj	-	central
+producción	n	la	production
+dormir	v	-	to sleep
+ganas	n	las	desire; tener ganas de = to feel like
+ocupar	v	-	to occupy; ocupado = busy
+recuerdo	n	el	memory, souvenir
+celebrar	v	-	to celebrate
+rápido	adj	-	fast, quick
+junio	n	el	June
+modelo	n	el	model
+apoyar	v	-	to support
+asunto	n	el	matter, issue
+demostrar	v	-	to show, to prove
+banco	n	el	bank; bench
+error	n	el	mistake
+pie	n	el	foot; a pie = on foot
+vender	v	-	to sell
+economía	n	la	economy
+justo	adj	-	fair; (adv) just, exactly
+dónde	adv	-	where?
+noviembre	n	el	November
+seis	num	-	six
+simplemente	adv	-	simply
+carta	n	la	letter; menu
+nación	n	la	nation
+corte	n	la	court; (el corte) cut
+estudiar	v	-	to study
+septiembre	n	el	September
+comunicación	n	la	communication
+ministro	n	el	minister
+perro	n	el	dog
+oficina	n	la	office
+presente	adj	-	present
+europeo	adj	-	European
+cabo	n	el	end; llevar a cabo = to carry out
+enviar	v	-	to send
+término	n	el	term, end
+agosto	n	el	August
+aun	adv	-	even
+ellas	pron	-	they, them (feminine)
+enero	n	el	January
+ustedes	pron	-	you (plural)
+compañero	n	el	classmate, coworker, partner
+fiesta	n	la	party, holiday
+alrededor	adv	-	around
+título	n	el	title, degree
+muestra	n	la	sample, sign
+acto	n	el	act, ceremony
+lucha	n	la	fight, struggle
+llamada	n	la	(phone) call
+cámara	n	la	camera; chamber
+febrero	n	el	February
+hija	n	la	daughter
+profesional	adj	-	professional
+auto	n	el	car
+superior	adj	-	upper, higher
+alcanzar	v	-	to reach
+éxito	n	el	success (not "exit")
+dedicar	v	-	to dedicate; dedicarse a = to do for a living
+pronto	adv	-	soon; de pronto = suddenly
+correr	v	-	to run
+ciencia	n	la	science
+mar	n	el	sea
+u	conj	-	or (before o-, ho-)
+ejército	n	el	army
+mencionar	v	-	to mention
+contenido	n	el	content
+premio	n	el	prize, award
+unidad	n	la	unit, unity
+construir	v	-	to build
+dólar	n	el	dollar
+serio	adj	-	serious; en serio = seriously
+cuál	pron	-	which?, what?
+interior	adj	-	inner, interior
+posición	n	la	position
+francés	n	el	French; (adj) French
+autoridad	n	la	authority
+encantar	v	-	to love (to delight); me encanta = I love it
+calidad	n	la	quality
+suficiente	adj	-	enough
+perfecto	adj	-	perfect
+diverso	adj	-	diverse, various
+suceder	v	-	to happen
+aumentar	v	-	to increase
+capaz	adj	-	capable, able
+echar	v	-	to throw, to pour; echar de menos = to miss
+par	n	el	pair, couple
+isla	n	la	island
+departamento	n	el	department; apartment
+material	n	el	material
+votar	v	-	to vote
+función	n	la	function, show
+meter	v	-	to put in
+cultural	adj	-	cultural
+estilo	n	el	style
+entrada	n	la	entrance, ticket
+cuarto	n	el	room; quarter; (adj) fourth
+cuestión	n	la	question, issue
+referir	v	-	referirse a = to refer to
+puerto	n	el	port
+animal	n	el	animal
+texto	n	el	text
+histórico	adj	-	historic, historical
+maestro	n	el	teacher
+declarar	v	-	to declare, to state
+metro	n	el	meter; subway
+posibilidad	n	la	possibility
+desear	v	-	to wish, to want
+generar	v	-	to generate
+época	n	la	era, time, season
+acá	adv	-	here (Latin America)
+encima	adv	-	on top, above
+por supuesto	adv	-	of course
+vía	n	la	way, route, track
+sueño	n	el	dream; sleepiness; tener sueño = to be sleepy
+extranjero	n	el	foreigner; abroad
+motivo	n	el	reason, motive
+directo	adj	-	direct
+crecer	v	-	to grow
+indicar	v	-	to indicate, to point out
+canal	n	el	channel, canal
+organizar	v	-	to organize
+estudiante	n	el	student
+destacar	v	-	to stand out, to highlight
+propuesta	n	la	proposal
+ah	intj	-	ah, oh
+ayer	adv	-	yesterday
+especialmente	adv	-	especially
+mediante	prep	-	by means of
+sol	n	el	sun
+edificio	n	el	building
+jugador	n	el	player
+ministerio	n	el	ministry
+relacionar	v	-	to relate, to connect
+construcción	n	la	construction
+comisión	n	la	commission, committee
+asegurar	v	-	to ensure, to assure
+opción	n	la	option
+perdido	adj	-	lost
+capacidad	n	la	ability, capacity
+banda	n	la	band, gang
+soler	v	-	to usually (do); suele = he usually
+defensa	n	la	defense
+propiedad	n	la	property
+personaje	n	el	character
+imaginar	v	-	to imagine
+colegio	n	el	school
+operación	n	la	operation
+costa	n	la	coast
+señalar	v	-	to point out
+conocimiento	n	el	knowledge
+ataque	n	el	attack
+práctica	n	la	practice
+documento	n	el	document
+vecino	n	el	neighbor
+desarrollar	v	-	to develop
+congreso	n	el	congress, conference
+institución	n	la	institution
+defender	v	-	to defend
+sufrir	v	-	to suffer
+energía	n	la	energy
+adelante	adv	-	forward; ¡adelante! = come in, go ahead
+arriba	adv	-	up, upstairs, above
+lejos	adv	-	far
+oro	n	el	gold
+plata	n	la	silver; money (colloquial)
+acceso	n	el	access
+domingo	n	el	Sunday
+hermoso	adj	-	beautiful
+contigo	pron	-	with you
+fútbol	n	el	soccer
+radio	n	la	radio
+interesante	adj	-	interesting
+versión	n	la	version
+evento	n	el	event
+tecnología	n	la	technology
+visita	n	la	visit, visitor
+venta	n	la	sale
+actuar	v	-	to act
+normal	adj	-	normal
+curso	n	el	course, school year
+dolor	n	el	pain
+original	adj	-	original
+fuego	n	el	fire
+especie	n	la	species, kind
+legal	adj	-	legal
+solución	n	la	solution
+encuentro	n	el	meeting, encounter
+tocar	v	-	to touch, to play (music); te toca = your turn
+boca	n	la	mouth
+preocupar	v	-	to worry; no te preocupes = don't worry
+informe	n	el	report
+similar	adj	-	similar
+informar	v	-	to inform
+comercial	adj	-	commercial
+familiar	adj	-	family; familiar; (n) relative
+club	n	el	club
+administración	n	la	administration
+finalmente	adv	-	finally
+ni siquiera	adv	-	not even
+lengua	n	la	tongue, language
+simple	adj	-	simple
+daño	n	el	damage, harm
+planta	n	la	plant, floor
+durar	v	-	to last
+romper	v	-	to break
+raro	adj	-	strange, rare
+esfuerzo	n	el	effort
+diez	num	-	ten
+mitad	n	la	half
+gusto	n	el	taste, pleasure; mucho gusto = nice to meet you
+particular	adj	-	particular, private
+cuánto	adv	-	how much?, how many?
+nacer	v	-	to be born
+culpa	n	la	fault, blame
+levantar	v	-	to lift; levantarse = to get up
+aplicación	n	la	app, application
+industria	n	la	industry
+hospital	n	el	hospital
+reforma	n	la	reform
+regresar	v	-	to return, to go back
+participación	n	la	participation
+líder	n	el	leader
+deseo	n	el	wish, desire
+pareja	n	la	couple, partner
+mejorar	v	-	to improve
+elemento	n	el	element
+descubrir	v	-	to discover
+ocasión	n	la	occasion
+reunión	n	la	meeting
+ciento	num	-	hundred (ciento uno = 101)
+origen	n	el	origin
+código	n	el	code
+proponer	v	-	to propose
+robar	v	-	to steal, to rob
+mamá	n	la	mom
+oír	v	-	to hear; ¡oye! = hey!
+marca	n	la	brand, mark
+conmigo	pron	-	with me
+crisis	n	la	crisis
+artista	n	el	artist
+enfermedad	n	la	illness, disease
+disponer	v	-	to arrange; dispuesto = willing
+reducir	v	-	to reduce
+ingreso	n	el	income, admission
+pago	n	el	payment
+activo	adj	-	active
+mente	n	la	mind
+juez	n	el	judge
+aspecto	n	el	aspect, appearance
+imposible	adj	-	impossible
+mandar	v	-	to send, to order
+bajar	v	-	to go down, to lower, to download
+sala	n	la	living room, hall
+anunciar	v	-	to announce
+candidato	n	el	candidate
+conjunto	n	el	set, group; (adj) joint
+alma	n	el	soul
+preferir	v	-	to prefer
+juicio	n	el	trial, judgment
+disfrutar	v	-	to enjoy
+aplicar	v	-	to apply
+actualmente	adv	-	currently (not "actually")
+sangre	n	la	blood
+violencia	n	la	violence
+diputado	n	el	congressman, deputy
+cielo	n	el	sky, heaven
+unión	n	la	union
+riesgo	n	el	risk
+consecuencia	n	la	consequence
+territorio	n	el	territory
+don	n	el	Mr. (with first name), gift
+asociación	n	la	association
+vino	n	el	wine
+depender	v	-	to depend; depende = it depends
+federal	adj	-	federal
+teléfono	n	el	telephone
+exterior	adj	-	outer, foreign
+merecer	v	-	to deserve
+expresar	v	-	to express
+victoria	n	la	victory
+sexo	n	el	sex
+ropa	n	la	clothes
+iniciar	v	-	to start
+probablemente	adv	-	probably
+solamente	adv	-	only
+detalle	n	el	detail
+marcha	n	la	march; en marcha = running
+religioso	adj	-	religious
+edición	n	la	edition
+izquierda	n	la	left
+cine	n	el	cinema, movies
+revista	n	la	magazine
+instituto	n	el	institute, high school
+reunir	v	-	to gather; reunirse = to meet
+género	n	el	gender, genre, kind
+sonar	v	-	to sound, to ring
+verde	adj	-	green
+referencia	n	la	reference
+respeto	n	el	respect
+formación	n	la	training, formation
+acompañar	v	-	to accompany
+publicación	n	la	publication, post
+televisión	n	la	television
+contrario	adj	-	opposite; al contrario = on the contrary
+lleno	adj	-	full
+querido	adj	-	dear, beloved
+sentar	v	-	to seat; sentarse = to sit down
+quitar	v	-	to remove, to take away
+grado	n	el	degree, grade
+objeto	n	el	object
+responsabilidad	n	la	responsibility
+barrio	n	el	neighborhood
+viajar	v	-	to travel
+fiscal	n	el	prosecutor; (adj) fiscal
+crítica	n	la	criticism, review
+responsable	adj	-	responsible
+mesa	n	la	table
+elegir	v	-	to choose, to elect
+constitución	n	la	constitution
+bonito	adj	-	pretty, nice
+abajo	adv	-	down, downstairs, below
+atrás	adv	-	back, behind
+siete	num	-	seven
+contrato	n	el	contract
+compra	n	la	purchase; ir de compras = to go shopping
+técnica	n	la	technique
+entregar	v	-	to deliver, to hand in
+víctima	n	la	victim
+suelo	n	el	floor, ground
+preparar	v	-	to prepare
+hermana	n	la	sister
+afirmar	v	-	to state, to affirm
+empleado	n	el	employee
+completar	v	-	to complete
+impuesto	n	el	tax
+científico	n	el	scientist; (adj) scientific
+famoso	adj	-	famous
+contacto	n	el	contact
+derecha	n	la	right (side)
+análisis	n	el	analysis
+apenas	adv	-	barely, hardly
+odio	n	el	hatred
+presencia	n	la	presence
+quizás	adv	-	maybe, perhaps
+totalmente	adv	-	totally
+materia	n	la	subject, matter
+tribunal	n	el	court
+transporte	n	el	transportation
+registro	n	el	record, registration
+resolver	v	-	to solve
+estrella	n	la	star
+costar	v	-	to cost
+falso	adj	-	false, fake
+enfrentar	v	-	to face, to confront
+abandonar	v	-	to abandon, to leave
+municipal	adj	-	municipal
+beneficio	n	el	benefit
+revolución	n	la	revolution
+luchar	v	-	to fight, to struggle
+régimen	n	el	regime, diet
+correcto	adj	-	correct
+figura	n	la	figure
+contener	v	-	to contain
+importancia	n	la	importance
+destino	n	el	destination, fate
+electoral	adj	-	electoral
+cuidado	n	el	care; ¡cuidado! = careful!
+esperanza	n	la	hope
+secreto	n	el	secret
+periodista	n	el	journalist
+sentimiento	n	el	feeling
+ambiente	n	el	environment, atmosphere
+basar	v	-	to base; basado en = based on
+marco	n	el	frame, framework
+verano	n	el	summer
+regla	n	la	rule; ruler
+abogado	n	el	lawyer
+estación	n	la	station; season
+independiente	adj	-	independent
+completo	adj	-	complete, full
+hogar	n	el	home
+estructura	n	la	structure
+golpe	n	el	blow, hit
+representante	n	el	representative
+frío	adj	-	cold; tener frío = to be cold
+determinar	v	-	to determine
+jamás	adv	-	never, ever
+prensa	n	la	press
+mínimo	adj	-	minimum
+memoria	n	la	memory
+concepto	n	el	concept
+democracia	n	la	democracy
+caja	n	la	box; checkout
+esposa	n	la	wife
+enemigo	n	el	enemy
+controlar	v	-	to control
+limitar	v	-	to limit
+lanzar	v	-	to throw, to launch
+letra	n	la	letter (of alphabet); lyrics
+atacar	v	-	to attack
+completamente	adv	-	completely
+salida	n	la	exit, departure
+probar	v	-	to try, to taste, to prove
+amplio	adj	-	wide, broad
+declaración	n	la	statement
+temporada	n	la	season
+escena	n	la	scene
+requerir	v	-	to require
+saludo	n	el	greeting; saludos = regards
+confirmar	v	-	to confirm
+distancia	n	la	distance
+piedra	n	la	stone, rock
+entrevista	n	la	interview
+básico	adj	-	basic
+doble	adj	-	double
+observar	v	-	to observe
+excelente	adj	-	excellent
+cliente	n	el	customer, client
+reino	n	el	kingdom
+tarea	n	la	task, homework
+cama	n	la	bed
+moderno	adj	-	modern
+fe	n	la	faith
+ocho	num	-	eight
+aumento	n	el	increase, raise
+debate	n	el	debate
+negar	v	-	to deny
+generación	n	la	generation
+afectar	v	-	to affect
+positivo	adj	-	positive
+creación	n	la	creation
+causar	v	-	to cause
+copa	n	la	cup, (wine) glass
+parque	n	el	park
+suyo	pron	-	his, hers, theirs, yours (formal)
+misión	n	la	mission
+naturaleza	n	la	nature
+protección	n	la	protection
+señora	n	la	lady, Mrs., ma'am
+tienda	n	la	store, shop; tent
+azul	adj	-	blue
+discurso	n	el	speech
+corto	adj	-	short
+herramienta	n	la	tool
+cercano	adj	-	close, nearby
+repetir	v	-	to repeat
+expresión	n	la	expression
+grave	adj	-	serious
+financiero	adj	-	financial
+pertenecer	v	-	to belong
+puro	adj	-	pure
+empleo	n	el	employment, job
+caminar	v	-	to walk
+mover	v	-	to move
+plazo	n	el	deadline, period; a plazos = in installments
+registrar	v	-	to register, to record
+delito	n	el	crime, offense
+teoría	n	la	theory
+comercio	n	el	trade, commerce
+característica	n	la	feature, characteristic
+pensamiento	n	el	thought
+soldado	n	el	soldier
+extraño	adj	-	strange
+deporte	n	el	sport
+detrás	adv	-	behind
+directamente	adv	-	directly
+doctor	n	el	doctor
+diseño	n	el	design
+triste	adj	-	sad
+intento	n	el	attempt
+idioma	n	el	language
+selección	n	la	selection; national team
+secretario	n	el	secretary
+provocar	v	-	to cause, to provoke
+enorme	adj	-	huge
+agente	n	el	agent, officer
+interno	adj	-	internal
+sección	n	la	section
+papa	n	la	potato; (el papa) the Pope
+llorar	v	-	to cry
+inversión	n	la	investment
+tradicional	adj	-	traditional
+superar	v	-	to overcome, to exceed
+sexual	adj	-	sexual
+conflicto	n	el	conflict
+silencio	n	el	silence
+confianza	n	la	trust, confidence
+hambre	n	el	hunger; tener hambre = to be hungry
+viernes	n	el	Friday
+estadounidense	adj	-	American (from the US)
+método	n	el	method
+tirar	v	-	to throw, to throw away; to pull
+exigir	v	-	to demand
+escritor	n	el	writer
+moral	adj	-	moral
+cantar	v	-	to sing
+habitante	n	el	inhabitant
+frase	n	la	sentence, phrase
+latino	adj	-	Latin, Latino
+enseñar	v	-	to teach, to show
+colectivo	adj	-	collective; (n) bus (Argentina)
+ruso	adj	-	Russian
+firmar	v	-	to sign
+ejercicio	n	el	exercise
+década	n	la	decade
+frontera	n	la	border
+inicio	n	el	start, beginning
+duro	adj	-	hard, tough
+tranquilo	adj	-	calm, quiet; ¡tranquilo! = relax!
+describir	v	-	to describe
+increíble	adj	-	incredible
+pelo	n	el	hair
+brazo	n	el	arm
+gobernador	n	el	governor
+demanda	n	la	demand, lawsuit
+bello	adj	-	beautiful
+parar	v	-	to stop
+carácter	n	el	character, personality
+rato	n	el	while, short time; al rato = in a while
+intención	n	la	intention
+municipio	n	el	municipality
+norma	n	la	rule, norm
+separar	v	-	to separate
+baño	n	el	bathroom, bath
+hotel	n	el	hotel
+alemán	adj	-	German
+presión	n	la	pressure
+batalla	n	la	battle
+visitar	v	-	to visit
+huevo	n	el	egg
+cita	n	la	appointment, date, quote
+correo	n	el	mail; correo electrónico = email
+gasto	n	el	expense
+piso	n	el	floor, story
+disponible	adj	-	available
+peligro	n	el	danger
+árbol	n	el	tree
+gratis	adj	-	free (of charge)
+crédito	n	el	credit
+costo	n	el	cost
+enterarse	v	-	to find out
+comentar	v	-	to comment, to mention
+extremo	adj	-	extreme; (n) end
+digital	adj	-	digital
+cadena	n	la	chain, (TV) network
+clave	n	la	key, password; (adj) key
+listo	adj	-	ready; smart
+despertar	v	-	to wake up
+límite	n	el	limit
+sencillo	adj	-	simple, easy
+tratado	n	el	treaty
+competencia	n	la	competition, skill
+archivo	n	el	file, archive
+comprender	v	-	to understand
+altura	n	la	height
+destruir	v	-	to destroy
+crecimiento	n	el	growth
+independencia	n	la	independence
+mando	n	el	command; control remoto
+estatal	adj	-	state, government
+pretender	v	-	to intend, to try (not "pretend")
+carne	n	la	meat
+aprovechar	v	-	to take advantage of, to make the most of
+periódico	n	el	newspaper
+asamblea	n	la	assembly
+identificar	v	-	to identify
+categoría	n	la	category
+regional	adj	-	regional
+tendencia	n	la	trend, tendency
+profundo	adj	-	deep
+solicitar	v	-	to request, to apply for
+matrimonio	n	el	marriage
+presupuesto	n	el	budget, estimate
+aprobar	v	-	to approve, to pass (an exam)
+eliminar	v	-	to remove, to delete
+marcar	v	-	to mark, to dial, to score
+pieza	n	la	piece, part
+reír	v	-	to laugh; reírse de = to laugh at
+faltar	v	-	to be missing, to lack
+facultad	n	la	faculty, school (of a university)
+técnico	adj	-	technical; (n) technician, coach
+dueño	n	el	owner
+efectivo	n	el	cash; (adj) effective
+corrupción	n	la	corruption
+cruz	n	la	cross
+capítulo	n	el	chapter, episode
+titular	n	el	headline; holder
+señal	n	la	signal, sign
+teatro	n	el	theater
+salvo	prep	-	except
+avión	n	el	airplane
+funcionario	n	el	official, civil servant
+droga	n	la	drug
+judicial	adj	-	judicial
+período	n	el	period
+actitud	n	la	attitude
+alcalde	n	el	mayor
+criticar	v	-	to criticize
+terreno	n	el	land, plot, ground
+asesinar	v	-	to murder
+honor	n	el	honor
+oposición	n	la	opposition
+carga	n	la	load, cargo, charge
+cristiano	adj	-	Christian
+dulce	adj	-	sweet; (n) candy
+festival	n	el	festival
+ordenar	v	-	to order, to tidy up
+vivienda	n	la	housing, home
+mina	n	la	mine
+gol	n	el	goal (soccer)
+paciente	n	el	patient; (adj) patient
+interesar	v	-	to interest; me interesa = I'm interested
+pérdida	n	la	loss
+electrónico	adj	-	electronic
+ubicar	v	-	to locate; ubicado = located
+sábado	n	el	Saturday
+estrategia	n	la	strategy
+mentira	n	la	lie
+distrito	n	el	district
+detener	v	-	to stop, to arrest
+pan	n	el	bread
+sorprender	v	-	to surprise
+confiar	v	-	to trust
+laboral	adj	-	work-related, labor
+café	n	el	coffee, café
+niña	n	la	girl
+cuento	n	el	story, tale
+tarjeta	n	la	card
+rosa	n	la	rose; (adj) pink
+surgir	v	-	to arise, to emerge
+agradecer	v	-	to thank, to be grateful
+piel	n	la	skin
+corriente	n	la	current; (adj) ordinary
+asesinato	n	el	murder
+equivocarse	v	-	to be wrong, to make a mistake
+ángel	n	el	angel
+alumno	n	el	student, pupil
+permanecer	v	-	to remain, to stay
+accidente	n	el	accident
+urbano	adj	-	urban
+villa	n	la	town, villa
+clásico	adj	-	classic, classical
+novela	n	la	novel; soap opera
+universitario	adj	-	university
+complejo	adj	-	complex
+prestar	v	-	to lend; prestar atención = to pay attention
+tren	n	el	train
+comienzo	n	el	beginning
+crimen	n	el	crime
+tratamiento	n	el	treatment
+genial	adj	-	great, brilliant
+flor	n	la	flower
+conversación	n	la	conversation
+león	n	el	lion
+velocidad	n	la	speed
+recuperar	v	-	to recover, to get back
+tamaño	n	el	size
+cubrir	v	-	to cover
+playa	n	la	beach
+torre	n	la	tower
+gato	n	el	cat
+favorito	adj	-	favorite
+disco	n	el	record, disk
+ruta	n	la	route
+bebé	n	el	baby
+sesión	n	la	session
+proteger	v	-	to protect
+democrático	adj	-	democratic
+actor	n	el	actor
+secundario	adj	-	secondary; (la secundaria) middle/high school
+previo	adj	-	previous, prior
+firma	n	la	signature; firm
+numeroso	adj	-	numerous
+conducir	v	-	to drive, to lead
+conferencia	n	la	conference, lecture
+regalo	n	el	gift, present
+propósito	n	el	purpose; a propósito = by the way, on purpose
+gestión	n	la	management
+a menudo	adv	-	often
+influencia	n	la	influence
+iniciativa	n	la	initiative
+fundamental	adj	-	fundamental
+desaparecer	v	-	to disappear
+molestar	v	-	to bother
+reina	n	la	queen
+avanzar	v	-	to advance, to move forward
+mío	pron	-	mine
+penal	adj	-	criminal, penal; (n) penalty kick
+oscuro	adj	-	dark
+etapa	n	la	stage, phase
+absoluto	adj	-	absolute
+factor	n	el	factor
+contexto	n	el	context
+eh	intj	-	eh, hey
+lunes	n	el	Monday
+novia	n	la	girlfriend, bride
+perdón	intj	-	sorry, excuse me
+ganador	n	el	winner
+inteligente	adj	-	intelligent, smart
+luna	n	la	moon
+cárcel	n	la	jail, prison
+aeropuerto	n	el	airport
+moneda	n	la	coin, currency
+acordar	v	-	to agree; acordarse de = to remember
+perfil	n	el	profile
+gas	n	el	gas
+inmediato	adj	-	immediate; de inmediato = right away
+alimento	n	el	food
+celular	n	el	cell phone
+invitar	v	-	to invite; te invito = my treat
+pedido	n	el	order (purchase)
+espíritu	n	el	spirit
+planeta	n	el	planet
+tradición	n	la	tradition
+asumir	v	-	to assume, to take on
+puente	n	el	bridge
+exponer	v	-	to expose, to exhibit, to present
+colocar	v	-	to place, to put
+bandera	n	la	flag
+plataforma	n	la	platform
+sede	n	la	headquarters, venue
+máximo	adj	-	maximum
+exactamente	adv	-	exactly
+principalmente	adv	-	mainly
+fotografía	n	la	photography, photograph
+definir	v	-	to define
+americano	adj	-	American
+ganado	n	el	cattle, livestock
+guardia	n	la	guard
+específico	adj	-	specific
+agregar	v	-	to add
+deuda	n	la	debt
+enlace	n	el	link
+dedo	n	el	finger, toe
+masa	n	la	mass, dough
+lenguaje	n	el	language (way of speaking)
+presentación	n	la	presentation, introduction
+mirada	n	la	look, glance
+oferta	n	la	offer, sale
+afuera	adv	-	outside
+recién	adv	-	recently, just
+visión	n	la	vision
+fundación	n	la	foundation
+tasa	n	la	rate
+experto	n	el	expert
+indígena	adj	-	indigenous
+argumento	n	el	argument, plot
+peligroso	adj	-	dangerous
+revelar	v	-	to reveal
+bolsa	n	la	bag; stock market
+pared	n	la	wall
+medicina	n	la	medicine
+biblioteca	n	la	library
+habitación	n	la	room, bedroom
+corresponder	v	-	to correspond, to be one's turn
+pantalla	n	la	screen
+consumo	n	el	consumption
+montaña	n	la	mountain
+interesado	adj	-	interested
+examen	n	el	exam
+papá	n	el	dad
+eléctrico	adj	-	electric
+debajo	adv	-	underneath; debajo de = under
+lluvia	n	la	rain
+recoger	v	-	to pick up, to collect
+plano	n	el	map, plan; (adj) flat
+taller	n	el	workshop, repair shop
+vehículo	n	el	vehicle
+búsqueda	n	la	search
+industrial	adj	-	industrial
+caballo	n	el	horse
+conciencia	n	la	conscience, awareness
+amar	v	-	to love
+discutir	v	-	to argue, to discuss
+capitán	n	el	captain
+católico	adj	-	Catholic
+sostener	v	-	to hold, to support
+adquirir	v	-	to acquire
+prohibir	v	-	to forbid; prohibido = forbidden
+permiso	n	el	permission; con permiso = excuse me
+animar	v	-	to encourage, to cheer up
+viento	n	el	wind
+máquina	n	la	machine
+beber	v	-	to drink
+foro	n	el	forum
+entidad	n	la	entity, organization
+promover	v	-	to promote
+añadir	v	-	to add
+pleno	adj	-	full; en pleno = in the middle of
+cuidar	v	-	to take care of
+bastar	v	-	to be enough; ¡basta! = enough!
+nueve	num	-	nine
+educativo	adj	-	educational
+sonido	n	el	sound
+japonés	adj	-	Japanese
+carretera	n	la	highway, road
+reserva	n	la	reservation, reserve
+deportivo	adj	-	sports
+regular	adj	-	regular; so-so
+vuelo	n	el	flight
+físico	adj	-	physical
+conectar	v	-	to connect
+guardar	v	-	to keep, to save
+concurso	n	el	contest
+ejecutivo	adj	-	executive
+respetar	v	-	to respect
+agencia	n	la	agency
+compromiso	n	el	commitment, engagement
+religión	n	la	religion
+emitir	v	-	to broadcast, to issue
+poderoso	adj	-	powerful
+identidad	n	la	identity
+calor	n	el	heat; tener calor = to be hot
+junta	n	la	meeting, board
+manejar	v	-	to drive (Latin America), to manage
+reciente	adj	-	recent
+basura	n	la	trash, garbage
+museo	n	el	museum
+extender	v	-	to extend
+investigar	v	-	to investigate, to research
+constituir	v	-	to constitute
+contestar	v	-	to answer
+temprano	adv	-	early
+amenaza	n	la	threat
+existencia	n	la	existence
+espalda	n	la	back (body)
+comité	n	el	committee
+división	n	la	division
+anual	adj	-	annual
+hoja	n	la	leaf, sheet of paper
+procedimiento	n	el	procedure
+escenario	n	el	stage, scenario
+imponer	v	-	to impose
+poseer	v	-	to possess
+tiro	n	el	shot
+administrativo	adj	-	administrative
+plantear	v	-	to raise, to propose
+concierto	n	el	concert
+motor	n	el	engine, motor
+alternativa	n	la	alternative
+belleza	n	la	beauty
+recomendar	v	-	to recommend
+discusión	n	la	argument, discussion
+bosque	n	el	forest
+caballero	n	el	gentleman, knight
+ay	intj	-	oh!, ouch!
+continuación	n	la	continuation; a continuación = next
+delante	adv	-	in front
+literatura	n	la	literature
+mapa	n	el	map
+resolución	n	la	resolution
+obligado	adj	-	obliged, forced
+palacio	n	el	palace
+evidencia	n	la	evidence
+kilómetro	n	el	kilometer
+adulto	n	el	adult
+rural	adj	-	rural
+liga	n	la	league
+individual	adj	-	individual
+invitado	n	el	guest
+femenino	adj	-	feminine, women's
+entrega	n	la	delivery
+audiencia	n	la	audience, hearing
+tuyo	pron	-	yours (informal)
+nombrar	v	-	to name, to appoint
+leche	n	la	milk
+no obstante	adv	-	nevertheless
+pobreza	n	la	poverty
+súper	adv	-	super, really (colloquial)
+vacaciones	n	las	vacation
+proporcionar	v	-	to provide
+instalación	n	la	facility, installation
+felicidad	n	la	happiness
+terrible	adj	-	terrible
+cocina	n	la	kitchen, cooking
+reconocimiento	n	el	recognition
+impedir	v	-	to prevent
+ventaja	n	la	advantage
+promedio	n	el	average
+decreto	n	el	decree
+revisar	v	-	to check, to review
+resistencia	n	la	resistance
+constante	adj	-	constant
+ventana	n	la	window
+primario	adj	-	primary; (la primaria) elementary school
+global	adj	-	global
+dividir	v	-	to divide
+rechazar	v	-	to reject
+organismo	n	el	organism, agency
+testigo	n	el	witness
+euro	n	el	euro
+obligar	v	-	to force, to oblige
+ejercer	v	-	to exercise, to practice (a profession)
+prisión	n	la	prison
+voluntad	n	la	will, willingness
+exposición	n	la	exhibition
+disposición	n	la	disposal, provision
+reacción	n	la	reaction
+útil	adj	-	useful
+denuncia	n	la	report (to police), complaint
+productor	n	el	producer
+actuación	n	la	performance
+notar	v	-	to notice
+asistir	v	-	to attend (not "assist")
+labor	n	la	work, task
+intervención	n	la	intervention
+cifra	n	la	figure, number
+escapar	v	-	to escape
+meta	n	la	goal, finish line
+individuo	n	el	individual
+trato	n	el	deal, treatment
+lindo	adj	-	pretty, nice (Latin America)
+cuándo	adv	-	when?
+ojalá	intj	-	I hope so, hopefully
+integrar	v	-	to integrate
+onda	n	la	wave; ¿qué onda? (MX) = what's up?
+valle	n	el	valley
+fijar	v	-	to fix, to set; fijarse = to notice
+comparar	v	-	to compare
+sentencia	n	la	sentence (court ruling)
+sorpresa	n	la	surprise
+tonto	adj	-	silly, dumb
+hallar	v	-	to find
+salario	n	el	salary, wage
+académico	adj	-	academic
+dominio	n	el	domain, control
+contribuir	v	-	to contribute
+ideal	adj	-	ideal
+italiano	adj	-	Italian
+impacto	n	el	impact
+habilidad	n	la	skill
+analizar	v	-	to analyze
+elevar	v	-	to raise
+vestido	n	el	dress
+humanidad	n	la	humanity
+patria	n	la	homeland
+breve	adj	-	brief
+placer	n	el	pleasure
+distribución	n	la	distribution
+inteligencia	n	la	intelligence
+entero	adj	-	whole, entire
+cortar	v	-	to cut
+frecuencia	n	la	frequency; con frecuencia = often
+liberal	adj	-	liberal
+empresario	n	el	businessman, entrepreneur
+cobrar	v	-	to charge, to get paid
+occidental	adj	-	western
+madera	n	la	wood
+extrañar	v	-	to miss (someone)
+afectado	adj	-	affected
+campeón	n	el	champion
+socio	n	el	partner, member
+bomba	n	la	bomb, pump
+superficie	n	la	surface
+nacido	adj	-	born
+atender	v	-	to attend to, to serve (customers)
+cargar	v	-	to load, to carry, to charge
+crítico	adj	-	critical; (n) critic
+saltar	v	-	to jump
+admitir	v	-	to admit
+física	n	la	physics
+inmediatamente	adv	-	immediately
+jueves	n	el	Thursday
+oh	intj	-	oh
+regreso	n	el	return
+musical	adj	-	musical
+cuadro	n	el	painting, picture; chart
+rodear	v	-	to surround
+gay	adj	-	gay
+lectura	n	la	reading
+exacto	adj	-	exact; ¡exacto! = exactly!
+raíz	n	la	root
+ilegal	adj	-	illegal
+dificultad	n	la	difficulty
+conexión	n	la	connection
+instrumento	n	el	instrument
+pierna	n	la	leg
+barco	n	el	ship, boat
+ayuntamiento	n	el	city council, town hall
+representación	n	la	representation, performance
+salvar	v	-	to save, to rescue
+colaboración	n	la	collaboration
+comportamiento	n	el	behavior
+sensación	n	la	feeling, sensation
+pelea	n	la	fight
+destinar	v	-	to assign, to allocate
+infantil	adj	-	children's, childish
+criminal	adj	-	criminal
+claramente	adv	-	clearly
+generalmente	adv	-	generally, usually
+explicación	n	la	explanation
+suma	n	la	sum, amount
+instalar	v	-	to install
+novio	n	el	boyfriend, groom
+licencia	n	la	license, leave
+garantizar	v	-	to guarantee
+anuncio	n	el	ad, announcement
+pista	n	la	clue, track, runway
+montón	n	el	pile; un montón de = a lot of
+cruzar	v	-	to cross
+citar	v	-	to quote, to make an appointment
+consistir	v	-	consistir en = to consist of
+show	n	el	show
+bola	n	la	ball
+tío	n	el	uncle
+socialista	adj	-	socialist
+actualidad	n	la	present time; current affairs
+aproximadamente	adv	-	approximately
+precisamente	adv	-	precisely, exactly
+detenido	adj	-	arrested, stopped
+traducción	n	la	translation
+jornada	n	la	(working) day, shift
+jardín	n	el	garden, yard
+perspectiva	n	la	perspective
+gritar	v	-	to shout, to scream
+caliente	adj	-	hot
+ámbito	n	el	field, sphere
+cometer	v	-	to commit (a crime, an error)
+senador	n	el	senator
+esconder	v	-	to hide
+intelectual	adj	-	intellectual
+escala	n	la	scale; stopover
+llegada	n	la	arrival
+Navidad	n	la	Christmas
+divertido	adj	-	fun, funny
+típico	adj	-	typical
+cubano	adj	-	Cuban
+apuntar	v	-	to point, to aim, to note down
+poeta	n	el	poet
+prometer	v	-	to promise
+amistad	n	la	friendship
+constitucional	adj	-	constitutional
+juventud	n	la	youth
+inferior	adj	-	lower, inferior
+temperatura	n	la	temperature
+cerebro	n	el	brain
+parecido	adj	-	similar
+precioso	adj	-	lovely, beautiful, precious
+raza	n	la	race, breed
+desaparecido	adj	-	missing
+probable	adj	-	probable, likely
+cansado	adj	-	tired
+moda	n	la	fashion; de moda = in style
+adoptar	v	-	to adopt
+acaso	adv	-	perhaps; por si acaso = just in case
+presidencia	n	la	presidency
+publicidad	n	la	advertising
+comunista	adj	-	communist
+bailar	v	-	to dance
+solar	adj	-	solar
+editorial	n	la	publisher; (el) editorial
+arreglar	v	-	to fix, to arrange
+vacío	adj	-	empty
+gráfico	n	el	chart, graphic
+británico	adj	-	British
+cola	n	la	line (queue), tail; glue
+personalidad	n	la	personality
+pintura	n	la	painting, paint
+encuesta	n	la	survey, poll
+judío	adj	-	Jewish
+universo	n	el	universe
+volar	v	-	to fly
+protesta	n	la	protest
+implicar	v	-	to imply, to involve
+pecho	n	el	chest
+volumen	n	el	volume
+héroe	n	el	hero
+limpio	adj	-	clean
+sugerir	v	-	to suggest
+adecuado	adj	-	appropriate, suitable
+permanente	adj	-	permanent
+punta	n	la	tip, point
+maravilloso	adj	-	wonderful
+encargado	n	el	person in charge, manager
+aparte	adv	-	apart, aside; aparte de = besides
+cáncer	n	el	cancer
+humor	n	el	humor, mood
+rápidamente	adv	-	quickly
+preparado	adj	-	prepared, ready
+clima	n	el	climate, weather
+príncipe	n	el	prince
+fase	n	la	phase
+mental	adj	-	mental
+muchacho	n	el	boy, young man
+dudar	v	-	to doubt
+caber	v	-	to fit
+sujeto	n	el	subject, individual
+posterior	adj	-	later, back
+restaurante	n	el	restaurant
+comandante	n	el	commander
+inicial	adj	-	initial
+investigador	n	el	researcher, investigator
+casado	adj	-	married
+grabar	v	-	to record
+consulta	n	la	consultation, query
+gordo	adj	-	fat
+correspondiente	adj	-	corresponding
+alianza	n	la	alliance; wedding ring
+maduro	adj	-	mature, ripe
+asistencia	n	la	attendance, assistance
+cumpleaños	n	el	birthday
+martes	n	el	Tuesday
+variedad	n	la	variety
+copia	n	la	copy
+costumbre	n	la	custom, habit
+descripción	n	la	description
+dictadura	n	la	dictatorship
+vencer	v	-	to defeat; to expire
+sumar	v	-	to add up
+caída	n	la	fall, drop
+universal	adj	-	universal
+lector	n	el	reader
+risa	n	la	laugh, laughter
+diseñar	v	-	to design
+desconocido	adj	-	unknown; (n) stranger
+resumen	n	el	summary
+dibujo	n	el	drawing
+disparar	v	-	to shoot
+temer	v	-	to fear
+rostro	n	el	face
+manifestación	n	la	demonstration, protest
+acceder	v	-	to access, to agree
+huir	v	-	to flee
+circunstancia	n	la	circumstance
+órgano	n	el	organ
+feo	adj	-	ugly
+colección	n	la	collection
+igualdad	n	la	equality
+invierno	n	el	winter
+normalmente	adv	-	normally, usually
+seguramente	adv	-	probably, surely
+software	n	el	software
+ingeniero	n	el	engineer
+asociado	adj	-	associated; (n) associate
+revolucionario	adj	-	revolutionary
+denominar	v	-	to name, to call
+conclusión	n	la	conclusion
+agarrar	v	-	to grab, to take (Latin America)
+fundar	v	-	to found
+otorgar	v	-	to grant, to award
+marido	n	el	husband
+contento	adj	-	happy, pleased
+emergencia	n	la	emergency
+sabio	adj	-	wise
+participante	n	el	participant
+abuela	n	la	grandmother
+alcance	n	el	reach, scope
+salón	n	el	living room, hall, classroom
+bar	n	el	bar
+estadística	n	la	statistic
+guía	n	el	guide; (la guía) guidebook
+propietario	n	el	owner
+horario	n	el	schedule
+robo	n	el	robbery, theft
+colonia	n	la	colony; neighborhood (MX)
+jurídico	adj	-	legal
+introducir	v	-	to introduce, to insert
+desastre	n	el	disaster
+firme	adj	-	firm
+asimismo	adv	-	likewise
+vergüenza	n	la	shame, embarrassment; ¡qué vergüenza! = how embarrassing!
+ruido	n	el	noise
+abuelo	n	el	grandfather
+herida	n	la	wound
+herido	adj	-	injured
+practicar	v	-	to practice
+mecanismo	n	el	mechanism
+emoción	n	la	emotion
+orgulloso	adj	-	proud
+oponer	v	-	oponerse a = to oppose
+preso	n	el	prisoner
+círculo	n	el	circle
+aportar	v	-	to contribute
+alegría	n	la	joy
+avance	n	el	advance, progress
+doler	v	-	to hurt; me duele = it hurts
+rueda	n	la	wheel
+tropa	n	la	troop
+amarillo	adj	-	yellow
+violento	adj	-	violent
+igualmente	adv	-	equally; ¡igualmente! = likewise!
+miércoles	n	el	Wednesday
+nuevamente	adv	-	again
+turismo	n	el	tourism
+muro	n	el	wall
+sombra	n	la	shadow, shade
+gastar	v	-	to spend
+devolver	v	-	to return (something), to give back
+definición	n	la	definition
+oído	n	el	(inner) ear, hearing
+arena	n	la	sand
+monte	n	el	mountain, hill
+ocultar	v	-	to hide
+obligación	n	la	obligation
+ala	n	el	wing
+armar	v	-	to assemble, to arm
+lento	adj	-	slow
+lago	n	el	lake
+griego	adj	-	Greek
+virgen	n	la	virgin
+castillo	n	el	castle
+mezcla	n	la	mixture, mix
+mejora	n	la	improvement
+traducir	v	-	to translate
+tabla	n	la	board, table (chart)
+talento	n	el	talent
+cero	num	-	zero
+enfermo	adj	-	sick
+diálogo	n	el	dialogue
+significado	n	el	meaning
+modificar	v	-	to modify
+involucrar	v	-	to involve
+cuello	n	el	neck, collar
+definitivamente	adv	-	definitely
+escolar	adj	-	school
+tono	n	el	tone
+potencial	adj	-	potential
+concreto	adj	-	specific, concrete; (n) concrete
+ánimo	n	el	spirits, mood; ¡ánimo! = cheer up!
+criterio	n	el	criterion, judgment
+rendir	v	-	to perform; rendirse = to give up
+fenómeno	n	el	phenomenon
+prever	v	-	to foresee, to plan
+complicado	adj	-	complicated
+combate	n	el	combat
+parlamento	n	el	parliament
+golpear	v	-	to hit
+promoción	n	la	promotion, special offer
+provincial	adj	-	provincial
+aéreo	adj	-	air, aerial
+nacimiento	n	el	birth
+plato	n	el	plate, dish
+llenar	v	-	to fill
+ritmo	n	el	rhythm, pace
+oeste	n	el	west
+fábrica	n	la	factory
+beso	n	el	kiss
+pasión	n	la	passion
+estadio	n	el	stadium
+odiar	v	-	to hate
+espectáculo	n	el	show, spectacle
+gratuito	adj	-	free (of charge)
+cerveza	n	la	beer
+manifestar	v	-	to express, to demonstrate
+columna	n	la	column
+editor	n	el	editor
+gobernar	v	-	to govern
+excepción	n	la	exception
+poesía	n	la	poetry
+computadora	n	la	computer
+enseñanza	n	la	teaching
+solicitud	n	la	application, request
+seco	adj	-	dry
+comprometer	v	-	to commit; comprometido = engaged, committed
+triunfo	n	el	victory, triumph
+ensayo	n	el	essay, rehearsal
+sueldo	n	el	salary
+múltiple	adj	-	multiple
+contratar	v	-	to hire
+romano	adj	-	Roman
+ignorar	v	-	to ignore, to not know
+absolutamente	adv	-	absolutely
+anteriormente	adv	-	previously
+dale	intj	-	OK, go ahead, come on (Latin America)
+evolución	n	la	evolution
+prácticamente	adv	-	practically
+tráfico	n	el	traffic
+asesino	n	el	murderer
+patrón	n	el	boss; pattern
+autónomo	adj	-	autonomous, self-employed
+oriental	adj	-	eastern
+componer	v	-	to compose; compuesto por = made up of
+zapato	n	el	shoe
+pelear	v	-	to fight
+imperio	n	el	empire
+pendiente	adj	-	pending; (n) earring, slope
+cable	n	el	cable
+renta	n	la	rent, income
+transmitir	v	-	to broadcast, to transmit
+culpable	adj	-	guilty
+logro	n	el	achievement
+pegar	v	-	to stick, to hit
+planear	v	-	to plan
+broma	n	la	joke
+retirar	v	-	to withdraw, to remove
+convocar	v	-	to call (a meeting), to summon
+interpretación	n	la	interpretation, performance
+símbolo	n	el	symbol
+idiota	adj	-	idiot
+cierre	n	el	closing, zipper
+diente	n	el	tooth
+grito	n	el	shout, scream
+elaborar	v	-	to make, to prepare
+artístico	adj	-	artistic
+partida	n	la	departure, game (match)
+horrible	adj	-	horrible
+sobrevivir	v	-	to survive
+poema	n	el	poem
+adentro	adv	-	inside
+cariño	n	el	affection; darling
+coronel	n	el	colonel
+excepto	prep	-	except
+filosofía	n	la	philosophy
+perfectamente	adv	-	perfectly
+dirigente	n	el	leader
+pelota	n	la	ball
+cabello	n	el	hair
+aviso	n	el	notice, warning
+garantía	n	la	guarantee, warranty
+localidad	n	la	town, locality
+concluir	v	-	to conclude
+baile	n	el	dance
+perseguir	v	-	to chase, to pursue
+promesa	n	la	promise
+potencia	n	la	power
+árabe	adj	-	Arab, Arabic
+bienvenido	adj	-	welcome
+conservar	v	-	to keep, to preserve
+literario	adj	-	literary
+desarrollado	adj	-	developed
+adicional	adj	-	additional
+insistir	v	-	to insist
+significativo	adj	-	significant
+jurar	v	-	to swear
+aventura	n	la	adventure
+facilitar	v	-	to make easier, to provide
+adolescente	n	el	teenager
+opinar	v	-	to think, to give an opinion
+castellano	n	el	Spanish (language)
+índice	n	el	index, rate
+relato	n	el	story, account
+gigante	adj	-	giant
+alejar	v	-	to move away; alejarse = to go away
+preocupación	n	la	concern, worry
+episodio	n	el	episode
+locura	n	la	madness
+entendido	adj	-	understood; ¡entendido! = got it!
+paquete	n	el	package
+inspirar	v	-	to inspire
+transformar	v	-	to transform
+fundador	n	el	founder
+academia	n	la	academy
+extra	adj	-	extra
+roca	n	la	rock
+abuso	n	el	abuse
+asiento	n	el	seat
+tecnológico	adj	-	technological
+legislativo	adj	-	legislative
+nave	n	la	ship, spacecraft
+terrorista	adj	-	terrorist
+medir	v	-	to measure
+infraestructura	n	la	infrastructure
+abrazo	n	el	hug
+temporal	adj	-	temporary
+brillante	adj	-	brilliant, shiny
+reflejar	v	-	to reflect
+patrimonio	n	el	heritage, assets
+primavera	n	la	spring
+recientemente	adv	-	recently
+sal	n	la	salt
+radical	adj	-	radical
+celebración	n	la	celebration
+instrucción	n	la	instruction
+presidencial	adj	-	presidential
+comparación	n	la	comparison
+trasladar	v	-	to move, to transfer
+incorporar	v	-	to incorporate
+queja	n	la	complaint
+sindicato	n	el	labor union
+guerrero	n	el	warrior
+extensión	n	la	extension, area
+conductor	n	el	driver
+torneo	n	el	tournament
+documental	n	el	documentary
+capa	n	la	layer, cape
+docente	n	el	teacher
+signo	n	el	sign
+sonrisa	n	la	smile
+ejecutar	v	-	to execute, to carry out
+ciclo	n	el	cycle
+turno	n	el	turn, shift
+voluntario	n	el	volunteer
+boda	n	la	wedding
+definitivo	adj	-	final, definitive
+dama	n	la	lady
+norteamericano	adj	-	North American, American
+entorno	n	el	environment, surroundings
+silla	n	la	chair
+denunciar	v	-	to report, to denounce
+carro	n	el	car (Latin America)
+incendio	n	el	fire (blaze)
+justificar	v	-	to justify
+ausencia	n	la	absence
+metal	n	el	metal
+residencia	n	la	residence
+pesado	adj	-	heavy; annoying
+comunicar	v	-	to communicate
+alcohol	n	el	alcohol
+apertura	n	la	opening
+fácilmente	adv	-	easily
+palo	n	el	stick
+cartel	n	el	poster, sign; cartel
+existente	adj	-	existing
+estúpido	adj	-	stupid
+someter	v	-	to subject, to submit
+operar	v	-	to operate
+obispo	n	el	bishop
+pacífico	adj	-	peaceful
+petición	n	la	request, petition
+débil	adj	-	weak
+ambiental	adj	-	environmental
+advertir	v	-	to warn
+externo	adj	-	external
+ejecución	n	la	execution
+riqueza	n	la	wealth
+variar	v	-	to vary
+quemar	v	-	to burn
+formato	n	el	format
+cantante	n	el	singer
+fila	n	la	row, line
+autorizar	v	-	to authorize
+piloto	n	el	pilot, driver
+disculpa	n	la	apology; disculpe = excuse me
+atraer	v	-	to attract
+perdonar	v	-	to forgive; perdona = sorry
+descansar	v	-	to rest
+agricultura	n	la	agriculture
+dignidad	n	la	dignity
+orgullo	n	el	pride
+oriente	n	el	east
+únicamente	adv	-	only, solely
+conservador	adj	-	conservative
+federación	n	la	federation
+porcentaje	n	el	percentage
+templo	n	el	temple
+entrenamiento	n	el	training
+negativo	adj	-	negative
+concentración	n	la	concentration
+relativo	adj	-	relative
+ingresar	v	-	to enter, to deposit, to log in
+fumar	v	-	to smoke
+acusado	n	el	defendant, accused
+fresco	adj	-	fresh, cool
+reclamar	v	-	to claim, to complain
+tormenta	n	la	storm
+interpretar	v	-	to interpret, to perform
+votación	n	la	vote, ballot
+primo	n	el	cousin
+reto	n	el	challenge
+olímpico	adj	-	Olympic
+acusar	v	-	to accuse
+renunciar	v	-	to resign, to give up
+fiel	adj	-	faithful
+laboratorio	n	el	laboratory
+acontecimiento	n	el	event
+evidente	adj	-	obvious
+colaborar	v	-	to collaborate
+gracioso	adj	-	funny
+homenaje	n	el	tribute
+esposo	n	el	husband
+negociación	n	la	negotiation
+margen	n	el	margin
+amenazar	v	-	to threaten
+fruto	n	el	fruit, result
+curioso	adj	-	curious
+obvio	adj	-	obvious
+poquito	n	el	a little bit
+brindar	v	-	to offer; to toast
+circular	v	-	to circulate
+coincidir	v	-	to coincide, to agree
+progreso	n	el	progress
+explotar	v	-	to explode, to exploit
+establecimiento	n	el	establishment
+techo	n	el	roof, ceiling
+amante	n	el	lover
+nene	n	el	little boy, baby
+tensión	n	la	tension, (blood) pressure
+experimentar	v	-	to experience, to experiment
+transmisión	n	la	broadcast, transmission
+enamorado	adj	-	in love
+extraordinario	adj	-	extraordinary
+rama	n	la	branch
+lanzamiento	n	el	launch, release
+fracaso	n	el	failure
+sierra	n	la	mountain range; saw
+pasajero	n	el	passenger
+soñar	v	-	to dream
+prima	n	la	cousin (female); bonus
+requisito	n	el	requirement
+inocente	adj	-	innocent
+disminuir	v	-	to decrease
+esquina	n	la	corner
+impulsar	v	-	to drive, to boost
+nuclear	adj	-	nuclear
+cultivo	n	el	crop, cultivation
+paro	n	el	strike; unemployment
+protagonista	n	el	main character
+lección	n	la	lesson
+princesa	n	la	princess
+masivo	adj	-	massive
+obviamente	adv	-	obviously
+senado	n	el	senate
+consciente	adj	-	aware, conscious
+esclavo	n	el	slave
+sagrado	adj	-	sacred
+batería	n	la	battery; drums
+cura	n	la	cure; (el cura) priest
+pez	n	el	fish (alive)
+habitual	adj	-	usual
+leyenda	n	la	legend; caption
+valiente	adj	-	brave
+intercambio	n	el	exchange
+condenado	adj	-	convicted, doomed
+postura	n	la	position, stance
+obrero	n	el	worker
+paseo	n	el	walk, stroll
+escoger	v	-	to choose
+feria	n	la	fair; small change (MX)
+latinoamericano	adj	-	Latin American
+calificar	v	-	to grade, to qualify
+cubierta	n	la	cover, deck
+medalla	n	la	medal
+lógica	n	la	logic
+traje	n	el	suit, costume
+defensor	n	el	defender
+sucio	adj	-	dirty
+corona	n	la	crown
+chiste	n	el	joke
+gloria	n	la	glory
+impresión	n	la	impression, printing
+drama	n	el	drama
+esencial	adj	-	essential
+estimar	v	-	to estimate; estimado = dear (in letters)
+olor	n	el	smell
+aclarar	v	-	to clarify
+ridículo	adj	-	ridiculous
+pedazo	n	el	piece, bit
+aceite	n	el	oil
+diablo	n	el	devil
+oración	n	la	sentence; prayer
+intenso	adj	-	intense
+legislación	n	la	legislation
+tardar	v	-	to take (time), to be late
+sabor	n	el	flavor, taste
+digno	adj	-	worthy, dignified
+portal	n	el	portal, website
+ligero	adj	-	light (weight)
+botella	n	la	bottle
+corrupto	adj	-	corrupt
+continente	n	el	continent
+consumidor	n	el	consumer
+antecedente	n	el	background, record
+confundir	v	-	to confuse
+aniversario	n	el	anniversary
+anoche	adv	-	last night
+cien	num	-	one hundred
+muchísimo	adv	-	very much, a great deal
+petróleo	n	el	oil (petroleum)
+posteriormente	adv	-	afterwards
+testimonio	n	el	testimony
+dispositivo	n	el	device
+frecuente	adj	-	frequent
+convencer	v	-	to convince
+combustible	n	el	fuel
+rayo	n	el	ray, lightning bolt
+nervioso	adj	-	nervous
+difundir	v	-	to spread, to broadcast
+arrancar	v	-	to start (a car), to pull out
+aparato	n	el	device, appliance
+parlamentario	adj	-	parliamentary
+audio	n	el	audio
+ubicación	n	la	location
+proceder	v	-	to proceed
+soportar	v	-	to stand, to put up with
+impresionante	adj	-	impressive
+inventar	v	-	to invent, to make up
+excusa	n	la	excuse
+queso	n	el	cheese
+recorrido	n	el	route, tour
+escritura	n	la	writing
+palma	n	la	palm
+pensión	n	la	pension; guesthouse
+violación	n	la	violation; rape
+especializar	v	-	especializarse en = to specialize in
+ajeno	adj	-	someone else's
+liberar	v	-	to free, to release
+labio	n	el	lip
+encargar	v	-	to order, to entrust; encargarse de = to take care of
+apreciar	v	-	to appreciate
+ciudadanía	n	la	citizenship
+funcionamiento	n	el	operation, functioning
+particularmente	adv	-	particularly
+fallo	n	el	ruling; failure
+acudir	v	-	to go to, to turn to
+forzar	v	-	to force
+vincular	v	-	to link
+nieto	n	el	grandson, grandchild
+charla	n	la	talk, chat
+camión	n	el	truck; bus (MX)
+hueso	n	el	bone
+caro	adj	-	expensive
+autobús	n	el	bus
+toro	n	el	bull
+ave	n	el	bird
+mandato	n	el	term (of office), mandate
+espejo	n	el	mirror
+ciego	adj	-	blind
+gira	n	la	tour
+componente	n	el	component
+creencia	n	la	belief
+escaso	adj	-	scarce
+creador	n	el	creator
+prioridad	n	la	priority
+inmigrante	n	el	immigrant
+guapo	adj	-	good-looking
+clasificar	v	-	to classify, to qualify
+ilusión	n	la	illusion; excitement, hope
+cooperación	n	la	cooperation
+infancia	n	la	childhood
+ingeniería	n	la	engineering
+manejo	n	el	handling, management
+moreno	adj	-	dark-haired, dark-skinned
+personalmente	adv	-	personally
+rol	n	el	role
+bolsillo	n	el	pocket
+tremendo	adj	-	tremendous
+portugués	adj	-	Portuguese
+contemporáneo	adj	-	contemporary
+acostumbrar	v	-	acostumbrarse a = to get used to
+cómodo	adj	-	comfortable
+dimensión	n	la	dimension
+eterno	adj	-	eternal
+atractivo	adj	-	attractive
+invertir	v	-	to invest
+protegido	adj	-	protected
+agradable	adj	-	pleasant
+comprobar	v	-	to check, to verify
+exitoso	adj	-	successful
+parcial	adj	-	partial
+servidor	n	el	server
+placa	n	la	plate, license plate
+sacerdote	n	el	priest
+centrar	v	-	to center, to focus
+intervenir	v	-	to intervene
+cuota	n	la	fee, quota
+aprobación	n	la	approval
+hierro	n	el	iron
+casar	v	-	casarse = to get married
+barra	n	la	bar, counter
+falla	n	la	fault, failure
+ramo	n	el	bouquet
+juzgar	v	-	to judge
+pico	n	el	peak, beak; y pico = and a bit
+polvo	n	el	dust, powder
+hacienda	n	la	estate, ranch; treasury
+conducta	n	la	behavior
+virtual	adj	-	virtual
+observación	n	la	observation
+aliado	n	el	ally
+apellido	n	el	last name
+embajador	n	el	ambassador
+auténtico	adj	-	authentic
+ladrón	n	el	thief
+llave	n	la	key
+marchar	v	-	to march, to go; marcharse = to leave
+reloj	n	el	clock, watch
+conceder	v	-	to grant
+productivo	adj	-	productive
+mate	n	el	mate (tea); checkmate
+avenida	n	la	avenue
+recorrer	v	-	to travel through, to go around
+seleccionar	v	-	to select
+nieve	n	la	snow
+emisión	n	la	broadcast, emission
+engañar	v	-	to deceive, to cheat
+ronda	n	la	round
+paisaje	n	el	landscape
+fraude	n	el	fraud
+lujo	n	el	luxury
+reducción	n	la	reduction
+bienestar	n	el	well-being
+doce	num	-	twelve
+secretaría	n	la	department, ministry
+suficientemente	adv	-	sufficiently
+veinte	num	-	twenty
+pata	n	la	leg (of animal or furniture), paw
+asistente	n	el	assistant
+noble	adj	-	noble
+diplomático	adj	-	diplomatic
+comunicado	n	el	statement, press release
+bebida	n	la	drink
+ceremonia	n	la	ceremony
+pintar	v	-	to paint
+cena	n	la	dinner
+aguantar	v	-	to bear, to stand, to hold on
+distribuir	v	-	to distribute
+borde	n	el	edge
+prisionero	n	el	prisoner
+estándar	adj	-	standard
+camiseta	n	la	T-shirt, jersey
+relevante	adj	-	relevant
+emplear	v	-	to employ, to use
+entrenador	n	el	coach, trainer
+situar	v	-	to place, to locate
+suspender	v	-	to suspend; to fail (an exam)
+preparación	n	la	preparation
+mágico	adj	-	magic
+arco	n	el	arch, bow; goal (soccer)
+préstamo	n	el	loan
+hilo	n	el	thread
+enfoque	n	el	focus, approach
+atravesar	v	-	to cross, to go through
+agrícola	adj	-	agricultural
+temor	n	el	fear
+bloque	n	el	block
+chocolate	n	el	chocolate
+juvenil	adj	-	youth, juvenile
+ahorro	n	el	saving
+ganancia	n	la	profit
+vaso	n	el	glass (for drinking)
+visitante	n	el	visitor
+milagro	n	el	miracle
+azúcar	n	el	sugar
+descanso	n	el	rest, break
+introducción	n	la	introduction
+de repente	adv	-	suddenly
+pollo	n	el	chicken
+canto	n	el	singing, song
+jurado	n	el	jury
+cinta	n	la	tape, ribbon
+finalizar	v	-	to finish
+salto	n	el	jump
+limpiar	v	-	to clean
+barato	adj	-	cheap
+fórmula	n	la	formula
+urgente	adj	-	urgent
+integrante	n	el	member
+sensible	adj	-	sensitive (not "sensible")
+manifiesto	n	el	manifesto; (adj) evident
+músico	n	el	musician
+pacto	n	el	pact
+profundidad	n	la	depth
+rango	n	el	rank, range
+alimentar	v	-	to feed
+crónica	n	la	chronicle, report
+depósito	n	el	deposit, warehouse
+colega	n	el	colleague
+curiosidad	n	la	curiosity
+clasificación	n	la	classification, standings
+turístico	adj	-	tourist
+charlar	v	-	to chat
+parada	n	la	stop
+actualizar	v	-	to update
+despedir	v	-	to fire; despedirse = to say goodbye
+patio	n	el	yard, courtyard
+saco	n	el	sack; jacket (Latin America)
+inútil	adj	-	useless
+aparentemente	adv	-	apparently
+difusión	n	la	spread, broadcasting
+magia	n	la	magic
+mantenimiento	n	el	maintenance
+posiblemente	adv	-	possibly
+relativamente	adv	-	relatively
+supremo	adj	-	supreme
+virus	n	el	virus
+multa	n	la	fine (penalty)
+aporte	n	el	contribution
+taxi	n	el	taxi
+matemáticas	n	las	math
+notable	adj	-	remarkable
+bienvenida	n	la	welcome
+evaluación	n	la	evaluation
+lucir	v	-	to look, to show off
+juzgado	n	el	court
+beca	n	la	scholarship
+lesión	n	la	injury
+modificación	n	la	modification
+moto	n	la	motorcycle
+derrota	n	la	defeat
+monumento	n	el	monument
+sexto	adj	-	sixth
+bloquear	v	-	to block
+aparición	n	la	appearance
+actualización	n	la	update
+designar	v	-	to appoint, to designate
+mono	n	el	monkey; (adj) cute
+equivalente	adj	-	equivalent
+aislar	v	-	to isolate
+suave	adj	-	soft, smooth
+anciano	n	el	elderly person
+policial	adj	-	police
+incidente	n	el	incident
+rebelde	adj	-	rebellious; (n) rebel
+manual	n	el	manual; (adj) manual
+caracterizar	v	-	to characterize
+uniforme	n	el	uniform
+rival	n	el	rival
+defecto	n	el	defect, flaw
+novedad	n	la	news, novelty
+obligatorio	adj	-	mandatory
+sólido	adj	-	solid
+competir	v	-	to compete
+infierno	n	el	hell
+liberación	n	la	liberation
+solidaridad	n	la	solidarity
+teniente	n	el	lieutenant
+terror	n	el	terror
+mensual	adj	-	monthly
+sanción	n	la	sanction, penalty
+nube	n	la	cloud
+liderar	v	-	to lead
+alerta	n	la	alert
+convenir	v	-	to suit; conviene = it's best to
+instante	n	el	instant, moment
+genio	n	el	genius
+manga	n	la	sleeve
+espada	n	la	sword
+tender	v	-	to tend; to hang out (laundry)
+residente	n	el	resident
+desgracia	n	la	misfortune; por desgracia = unfortunately
+formal	adj	-	formal
+pecado	n	el	sin
+portada	n	la	cover, front page
+castigo	n	el	punishment
+dieta	n	la	diet
+espiritual	adj	-	spiritual
+fijo	adj	-	fixed
+recomendación	n	la	recommendation
+hombro	n	el	shoulder
+nativo	adj	-	native
+delincuente	n	el	criminal
+campesino	n	el	farmer, peasant
+bicicleta	n	la	bicycle
+composición	n	la	composition
+sanitario	adj	-	health; (n) toilet
+fabricar	v	-	to manufacture
+masculino	adj	-	masculine, men's
+colgar	v	-	to hang (up)
+cumbre	n	la	summit
+profesión	n	la	profession
+desierto	n	el	desert
+agenda	n	la	planner, schedule
+fallar	v	-	to fail, to miss
+explotación	n	la	exploitation
+renuncia	n	la	resignation
+reporte	n	el	report
+célula	n	la	cell
+gris	adj	-	gray
+humo	n	el	smoke
+inscripción	n	la	registration, enrollment
+mancha	n	la	stain, spot
+kilo	n	el	kilo
+adiós	intj	-	goodbye
+programación	n	la	programming, schedule
+últimamente	adv	-	lately
+republicano	adj	-	republican
+constar	v	-	to be stated; consta de = consists of
+montar	v	-	to ride, to set up
+cristal	n	el	glass, crystal
+conforme	adj	-	satisfied; conforme a = in accordance with
+operativo	adj	-	operational; (n) operation
+huelga	n	la	strike
+proveedor	n	el	supplier, provider
+aldea	n	la	village
+nariz	n	la	nose
+ampliar	v	-	to expand, to widen
+certificado	n	el	certificate
+instancia	n	la	instance; en última instancia = ultimately
+mecánico	n	el	mechanic
+vela	n	la	candle; sail
+bala	n	la	bullet
+especialista	n	el	specialist
+pastor	n	el	shepherd, pastor
+galería	n	la	gallery
+álbum	n	el	album
+rumor	n	el	rumor
+etiqueta	n	la	label, tag
+ocupación	n	la	occupation
+culto	n	el	worship; (adj) educated
+adaptar	v	-	to adapt
+incremento	n	el	increase
+aborto	n	el	abortion, miscarriage
+desafío	n	el	challenge
+cuadrado	adj	-	square
+billete	n	el	bill (money), ticket
+tarifa	n	la	rate, fare
+químico	adj	-	chemical
+cerro	n	el	hill
+tesoro	n	el	treasure
+paralelo	adj	-	parallel
+rendimiento	n	el	performance, yield
+autorización	n	la	authorization
+salvaje	adj	-	wild
+arquitectura	n	la	architecture
+duración	n	la	duration, length
+periodismo	n	el	journalism
+treinta	num	-	thirty
+tránsito	n	el	traffic, transit
+flujo	n	el	flow
+lágrima	n	la	tear (crying)
+transformación	n	la	transformation
+cobertura	n	la	coverage
+emperador	n	el	emperor
+ola	n	la	wave
+territorial	adj	-	territorial
+divino	adj	-	divine
+semilla	n	la	seed
+apuesta	n	la	bet
+mineral	n	el	mineral
+reportar	v	-	to report
+caza	n	la	hunting
+multitud	n	la	crowd
+absurdo	adj	-	absurd
+combinación	n	la	combination
+misterio	n	el	mystery
+violar	v	-	to violate; to rape
+eje	n	el	axis, axle
+corporación	n	la	corporation
+escalera	n	la	stairs, ladder
+acusación	n	la	accusation
+ideología	n	la	ideology
+reflexionar	v	-	to reflect, to think about
+mentir	v	-	to lie
+paja	n	la	straw
+cubierto	adj	-	covered; (n) piece of cutlery
+anillo	n	el	ring
+pantalón	n	el	pants, trousers
+cumplimiento	n	el	fulfillment, compliance
+destrucción	n	la	destruction

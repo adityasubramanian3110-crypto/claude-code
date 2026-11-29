@@ -36,6 +36,11 @@ export function Settings({ snap, onChange }: { snap: Snapshot; onChange: () => v
           <input type="range" min={0} max={30} value={s.newPerDay} onChange={(e) => update({ newPerDay: +e.target.value })} />
         </label>
         <label>
+          New top-2500 words per day <b>{s.freqPerDay}</b>
+          <input type="range" min={0} max={30} value={s.freqPerDay} onChange={(e) => update({ freqPerDay: +e.target.value })} />
+          <small>On top of the daily new cards above. 10 a day covers the top 2500 in about 8 months.</small>
+        </label>
+        <label>
           Session length <b>{s.sessionMinutes} min</b>
           <input type="range" min={5} max={30} step={5} value={s.sessionMinutes} onChange={(e) => update({ sessionMinutes: +e.target.value })} />
         </label>
@@ -91,6 +96,11 @@ export function Settings({ snap, onChange }: { snap: Snapshot; onChange: () => v
         <p>
           Voices: Azure neural voices es-MX Dalia and Jorge. Illustrations:{' '}
           <a href="https://openmoji.org" target="_blank" rel="noreferrer">OpenMoji</a>, CC BY-SA 4.0.
+        </p>
+        <p>
+          Top 2500 word frequencies:{' '}
+          <a href="https://github.com/rspeer/wordfreq" target="_blank" rel="noreferrer">wordfreq</a> by Robyn Speer et al.,
+          CC BY-SA 4.0, merged into dictionary forms and curated for Latin American Spanish.
         </p>
       </div>
     </section>
